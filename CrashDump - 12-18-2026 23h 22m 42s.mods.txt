@@ -1,0 +1,1830 @@
+Version: 4.1.1.7854485
+Platform: steam
+
+-------------------------
+Altered/Added files 801
+bin\- gleaming sun -.ini
+bin\bg3 2026-11-18 21-47-03_595.png
+bin\bg3_dx11 2025-12-12 00-26-53_789.png
+bin\DWrite.dll
+bin\gleeming sun.ini
+bin\imgui.ini
+bin\ReShade.ini
+bin\ReShadePreset.ini
+bin\ScriptExtenderSettings.json
+bin\version.dll
+Data\SEMergedTileSet.gts
+Data\SEMergedTileSet_0.gts
+bin\reshade-shaders\Shaders\Blending.fxh
+bin\reshade-shaders\Shaders\Daltonize.fx
+bin\reshade-shaders\Shaders\Deband.fx
+bin\reshade-shaders\Shaders\DisplayDepth.fx
+bin\reshade-shaders\Shaders\DrawText.fxh
+bin\reshade-shaders\Shaders\LUT.fx
+bin\reshade-shaders\Shaders\Macros.fxh
+bin\reshade-shaders\Shaders\ReShade.fxh
+bin\reshade-shaders\Shaders\ReShadeUI.fxh
+bin\reshade-shaders\Shaders\TriDither.fxh
+bin\reshade-shaders\Shaders\UIMask.fx
+bin\reshade-shaders\Textures\FontAtlas.png
+bin\reshade-shaders\Textures\lut.png
+Data\Localization\English\Z DemonDialogs.loca
+Data\Localization\English\Z DhampirDialogs.loca
+Data\Public\STAV\ST_Body_Tattoos.DDS
+bin\reshade-shaders\Shaders\SweetFX\ASCII.fx
+bin\reshade-shaders\Shaders\SweetFX\Border.fx
+bin\reshade-shaders\Shaders\SweetFX\Cartoon.fx
+bin\reshade-shaders\Shaders\SweetFX\CAS.fx
+bin\reshade-shaders\Shaders\SweetFX\ChromaticAberration.fx
+bin\reshade-shaders\Shaders\SweetFX\ColorMatrix.fx
+bin\reshade-shaders\Shaders\SweetFX\Compare.fx
+bin\reshade-shaders\Shaders\SweetFX\CRT.fx
+bin\reshade-shaders\Shaders\SweetFX\Curves.fx
+bin\reshade-shaders\Shaders\SweetFX\DPX.fx
+bin\reshade-shaders\Shaders\SweetFX\FakeHDR.fx
+bin\reshade-shaders\Shaders\SweetFX\FilmGrain.fx
+bin\reshade-shaders\Shaders\SweetFX\FXAA.fx
+bin\reshade-shaders\Shaders\SweetFX\FXAA.fxh
+bin\reshade-shaders\Shaders\SweetFX\Layer.fx
+bin\reshade-shaders\Shaders\SweetFX\Levels.fx
+bin\reshade-shaders\Shaders\SweetFX\LiftGammaGain.fx
+bin\reshade-shaders\Shaders\SweetFX\LumaSharpen.fx
+bin\reshade-shaders\Shaders\SweetFX\Monochrome.fx
+bin\reshade-shaders\Shaders\SweetFX\Nostalgia.fx
+bin\reshade-shaders\Shaders\SweetFX\Sepia.fx
+bin\reshade-shaders\Shaders\SweetFX\SMAA.fx
+bin\reshade-shaders\Shaders\SweetFX\SMAA.fxh
+bin\reshade-shaders\Shaders\SweetFX\Splitscreen.fx
+bin\reshade-shaders\Shaders\SweetFX\Technicolor.fx
+bin\reshade-shaders\Shaders\SweetFX\Technicolor2.fx
+bin\reshade-shaders\Shaders\SweetFX\Tonemap.fx
+bin\reshade-shaders\Shaders\SweetFX\Vibrance.fx
+bin\reshade-shaders\Shaders\SweetFX\Vignette.fx
+bin\reshade-shaders\Textures\SweetFX\AreaTex.png
+bin\reshade-shaders\Textures\SweetFX\Layer.png
+bin\reshade-shaders\Textures\SweetFX\SearchTex.png
+Data\Generated\Public\SCO\__folder_managed_by_vortex
+Data\Public\Shared\EquipmentTypes\EquipmentTypes.lsx
+Data\Public\Shared\EquipmentTypes\__folder_managed_by_vortex
+Data\Public\STAV\BodyScars\ST_DRO_FS_BodyScar.DDS
+Data\Public\STAV\BodyScars\ST_DRO_FS_BodyScarNM.DDS
+Data\Public\STAV\BodyScars\ST_DRO_F_BodyScar.DDS
+Data\Public\STAV\BodyScars\ST_DRO_F_BodyScarNM.DDS
+Data\Public\STAV\BodyScars\ST_DRO_MS_BodyScar.DDS
+Data\Public\STAV\BodyScars\ST_DRO_MS_BodyScarNM.DDS
+Data\Public\STAV\BodyScars\ST_DRO_M_BodyScar.DDS
+Data\Public\STAV\BodyScars\ST_DRO_M_BodyScarNM.DDS
+Data\Public\STAV\BodyScars\ST_DWR_F_BodyScar.DDS
+Data\Public\STAV\BodyScars\ST_DWR_F_BodyScarNM.DDS
+Data\Public\STAV\BodyScars\ST_DWR_M_BodyScar.DDS
+Data\Public\STAV\BodyScars\ST_DWR_M_BodyScarNM.DDS
+Data\Public\STAV\BodyScars\ST_ELF_FS_BodyScar.DDS
+Data\Public\STAV\BodyScars\ST_ELF_FS_BodyScarNM.DDS
+Data\Public\STAV\BodyScars\ST_ELF_F_BodyScar.DDS
+Data\Public\STAV\BodyScars\ST_ELF_F_BodyScarNM.DDS
+Data\Public\STAV\BodyScars\ST_ELF_MS_BodyScar.DDS
+Data\Public\STAV\BodyScars\ST_ELF_MS_BodyScarNM.DDS
+Data\Public\STAV\BodyScars\ST_ELF_M_BodyScar.DDS
+Data\Public\STAV\BodyScars\ST_ELF_M_BodyScarNM.DDS
+Data\Public\STAV\BodyScars\ST_GNO_F_BodyScar.DDS
+Data\Public\STAV\BodyScars\ST_GNO_F_BodyScarNM.DDS
+Data\Public\STAV\BodyScars\ST_GNO_M_BodyScar.DDS
+Data\Public\STAV\BodyScars\ST_GNO_M_BodyScarNM.DDS
+Data\Public\STAV\BodyScars\ST_GTY_F_BodyScar.DDS
+Data\Public\STAV\BodyScars\ST_GTY_F_BodyScarNM.DDS
+Data\Public\STAV\BodyScars\ST_GTY_M_BodyScar.DDS
+Data\Public\STAV\BodyScars\ST_GTY_M_BodyScarNM.DDS
+Data\Public\STAV\BodyScars\ST_HEL_FS_BodyScar.DDS
+Data\Public\STAV\BodyScars\ST_HEL_FS_BodyScarNM.DDS
+Data\Public\STAV\BodyScars\ST_HEL_F_BodyScar.DDS
+Data\Public\STAV\BodyScars\ST_HEL_F_BodyScarNM.DDS
+Data\Public\STAV\BodyScars\ST_HEL_MS_BodyScar.DDS
+Data\Public\STAV\BodyScars\ST_HEL_MS_BodyScarNM.DDS
+Data\Public\STAV\BodyScars\ST_HEL_M_BodyScar.DDS
+Data\Public\STAV\BodyScars\ST_HEL_M_BodyScarNM.DDS
+Data\Public\STAV\BodyScars\ST_HFL_F_BodyScar.DDS
+Data\Public\STAV\BodyScars\ST_HFL_F_BodyScarNM.DDS
+Data\Public\STAV\BodyScars\ST_HFL_M_BodyScar.DDS
+Data\Public\STAV\BodyScars\ST_HFL_M_BodyScarNM.DDS
+Data\Public\STAV\BodyScars\ST_HRC_F_BodyScar.DDS
+Data\Public\STAV\BodyScars\ST_HRC_F_BodyScarNM.DDS
+Data\Public\STAV\BodyScars\ST_HRC_M_BodyScar.DDS
+Data\Public\STAV\BodyScars\ST_HRC_M_BodyScarNM.DDS
+Data\Public\STAV\BodyScars\ST_HUM_FS_BodyScar.DDS
+Data\Public\STAV\BodyScars\ST_HUM_FS_BodyScarNM.DDS
+Data\Public\STAV\BodyScars\ST_HUM_F_BodyScar.DDS
+Data\Public\STAV\BodyScars\ST_HUM_F_BodyScarNM.DDS
+Data\Public\STAV\BodyScars\ST_HUM_MS_BodyScar.DDS
+Data\Public\STAV\BodyScars\ST_HUM_MS_BodyScarNM.DDS
+Data\Public\STAV\BodyScars\ST_HUM_M_BodyScar.DDS
+Data\Public\STAV\BodyScars\ST_HUM_M_BodyScarNM.DDS
+Data\Public\STAV\BodyScars\ST_TIF_FS_BodyScar.DDS
+Data\Public\STAV\BodyScars\ST_TIF_FS_BodyScarNM.DDS
+Data\Public\STAV\BodyScars\ST_TIF_F_BodyScar.DDS
+Data\Public\STAV\BodyScars\ST_TIF_F_BodyScarNM.DDS
+Data\Public\STAV\BodyScars\ST_TIF_MS_BodyScar.DDS
+Data\Public\STAV\BodyScars\ST_TIF_MS_BodyScarNM.DDS
+Data\Public\STAV\BodyScars\ST_TIF_M_BodyScar.DDS
+Data\Public\STAV\BodyScars\ST_TIF_M_BodyScarNM.DDS
+Data\Public\STAV\Tattoos\ST_Body_Tattoos.DDS
+Data\Public\STAV\Tattoos\ST_DraconicScales.DDS
+Data\Public\STAV\Tattoos\ST_DraconicScalesNM.DDS
+Data\Public\STAV\Tattoos\ST_Genital_Tattoos.DDS
+Data\Public\STAV\Tattoos\ST_Head_Tattoos.DDS
+Data\Public\STAV\Tattoos\ST_Makeup.DDS
+Data\Public\STAV\Tattoos\ST_Scars.DDS
+Data\Generated\Public\Elven_Weaponry_Dryad\EquipmentTypes\EquipmentTypes.lsx
+Data\Generated\Public\Elven_Weaponry_Dryad\GUI\Icons_Items.lsx
+Data\Generated\Public\Elven_Weaponry_Dryad\RootTemplates\_merged.lsf.lsx
+Data\Generated\Public\SCO\Assets\__folder_managed_by_vortex
+Data\Generated\Public\xx_HEL_Head\Assets\xx_HEL_Head02TIF_HMVY.DDS
+Data\Generated\Public\xx_HEL_Head\Assets\xx_HEL_Head02_HMVY.DDS
+Data\Generated\Public\xx_HEL_Head\Assets\xx_HEL_HeadTIF_HMVY.DDS
+Data\Generated\Public\xx_HEL_Head\Assets\xx_HEL_Head_HMVY.DDS
+Data\Public\Game\GUI\Widgets\LoadingScreen.xaml
+Data\Public\Game\GUI\Widgets\__folder_managed_by_vortex
+Data\Public\Gustav\Timeline\CharacterLight\CharacterLight_Gustav.lsf
+Data\Public\Gustav\Timeline\CharacterLight\CharacterLight_Gustav.lsx
+Data\Public\STAV\BodyScars\Companions\ST_Astarion_BodyScar.DDS
+Data\Public\STAV\BodyScars\Companions\ST_Astarion_BodyScarNM.DDS
+Data\Public\STAV\BodyScars\Companions\ST_Gale_BodyScar.DDS
+Data\Public\STAV\BodyScars\Companions\ST_Gale_BodyScarNM.DDS
+Data\Public\STAV\BodyScars\Companions\ST_Halsin_BodyScar.DDS
+Data\Public\STAV\BodyScars\Companions\ST_Halsin_BodyScarNM.DDS
+Data\Public\STAV\BodyScars\Companions\ST_Jaheira_BodyScar.DDS
+Data\Public\STAV\BodyScars\Companions\ST_Jaheira_BodyScarNM.DDS
+Data\Public\STAV\BodyScars\Companions\ST_Karlach_BodyScar.DDS
+Data\Public\STAV\BodyScars\Companions\ST_Karlach_BodyScarNM.DDS
+Data\Public\STAV\BodyScars\Companions\ST_Laezel_BodyScar.DDS
+Data\Public\STAV\BodyScars\Companions\ST_Laezel_BodyScarNM.DDS
+Data\Public\STAV\BodyScars\Companions\ST_Minsc_BodyScar.DDS
+Data\Public\STAV\BodyScars\Companions\ST_Minsc_BodyScarNM.DDS
+Data\Public\STAV\BodyScars\Companions\ST_Minthara_BodyScar.DDS
+Data\Public\STAV\BodyScars\Companions\ST_Minthara_BodyScarNM.DDS
+Data\Public\STAV\BodyScars\Companions\ST_Shadowheart_BodyScar.DDS
+Data\Public\STAV\BodyScars\Companions\ST_Shadowheart_BodyScarNM.DDS
+Data\Public\STAV\BodyScars\Companions\ST_Wyll_BodyScar.DDS
+Data\Public\STAV\BodyScars\Companions\ST_Wyll_BodyScarNM.DDS
+Data\Generated\Public\Elven_Weaponry_Dryad\Stats\Generated\ItemCombos.txt
+Data\Generated\Public\Elven_Weaponry_Dryad\Stats\Generated\TreasureTable.txt
+Data\Generated\Public\Shared\Assets\Characters\__folder_managed_by_vortex
+Data\Public\Game\GUI\Assets\DMSettings\difficulty_01_bg_d.dds
+Data\Public\Game\GUI\Assets\DMSettings\difficulty_01_bg_h.dds
+Data\Public\Game\GUI\Assets\DMSettings\difficulty_02_bg_d.dds
+Data\Public\Game\GUI\Assets\DMSettings\difficulty_02_bg_h.dds
+Data\Public\Game\GUI\Assets\DMSettings\difficulty_03_bg_d.dds
+Data\Public\Game\GUI\Assets\DMSettings\difficulty_03_bg_h.dds
+Data\Public\Game\GUI\Assets\DMSettings\difficulty_04_bg_d.DDS
+Data\Public\Game\GUI\Assets\DMSettings\difficulty_04_bg_h.DDS
+Data\Public\Game\GUI\Assets\DMSettings\difficulty_05_bg_d.dds
+Data\Public\Game\GUI\Assets\DMSettings\difficulty_05_bg_h.dds
+Data\Public\Game\GUI\AssetsLowRes\DMSettings\difficulty_01_bg_d.dds
+Data\Public\Game\GUI\AssetsLowRes\DMSettings\difficulty_01_bg_h.dds
+Data\Public\Game\GUI\AssetsLowRes\DMSettings\difficulty_02_bg_d.dds
+Data\Public\Game\GUI\AssetsLowRes\DMSettings\difficulty_02_bg_h.dds
+Data\Public\Game\GUI\AssetsLowRes\DMSettings\difficulty_03_bg_d.dds
+Data\Public\Game\GUI\AssetsLowRes\DMSettings\difficulty_03_bg_h.dds
+Data\Public\Game\GUI\AssetsLowRes\DMSettings\difficulty_04_bg_d.DDS
+Data\Public\Game\GUI\AssetsLowRes\DMSettings\difficulty_04_bg_h.DDS
+Data\Public\Game\GUI\AssetsLowRes\DMSettings\difficulty_05_bg_d.dds
+Data\Public\Game\GUI\AssetsLowRes\DMSettings\difficulty_05_bg_h.dds
+Data\Public\Shared\Stats\Generated\Data\Passive.txt
+Data\Public\Shared\Stats\Generated\Data\Status_BOOST.txt
+Data\Generated\Public\Elven_Weaponry_Dryad\Assets\Textures\Icons\EW_Icons_Dryad.dds
+Data\Generated\Public\Elven_Weaponry_Dryad\Content\UI\[PAK]_UI\_merged.lsf.lsx
+Data\Generated\Public\Elven_Weaponry_Dryad\Stats\Generated\Data\Dryad.txt
+Data\Generated\Public\Elven_Weaponry_Dryad\Stats\Generated\Data\Dryad_Passive.txt
+Data\Generated\Public\Elven_Weaponry_Dryad\Stats\Generated\Data\Dryad_Spells.txt
+Data\Generated\Public\Elven_Weaponry_Dryad\Stats\Generated\Data\Dryad_Status.txt
+Data\Generated\Public\Shared\Assets\Characters\Githyanki\__folder_managed_by_vortex
+Data\Generated\Public\Shared\Assets\Characters\_Models\__folder_managed_by_vortex
+Data\Generated\Public\Elven_Weaponry_Dryad\Content\Assets\Weapons\[PAK]_EWDryad\_merged.lsf.lsx
+Data\Generated\Public\Shared\Assets\Characters\Githyanki\Female_Armor\__folder_managed_by_vortex
+Data\Generated\Public\Shared\Assets\Characters\_Models\Dragonborn\__folder_managed_by_vortex
+Data\Generated\Public\Shared\Assets\Characters\_Models\Githyanki\__folder_managed_by_vortex
+Data\Generated\Public\Shared\Assets\Characters\_Models\HalfOrcs\__folder_managed_by_vortex
+Data\Generated\Public\Shared\Assets\Characters\_Models\Humans\__folder_managed_by_vortex
+Data\Generated\Public\Shared\Assets\Characters\_Models\Tieflings\__folder_managed_by_vortex
+Data\Generated\Public\Shared\Assets\Characters\_Models\_SharedAssets\__folder_managed_by_vortex
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\_SharedAssets\__folder_managed_by_vortex
+Data\Public\Shared\Content\Assets\Characters\Dragonborn\[PAK]_Male_Armor\_merged.lsf
+Data\Public\Shared\Content\Assets\Characters\Dragonborn\[PAK]_Male_Armor\_merged.lsx
+Data\Public\Shared\Content\Assets\Characters\Dragonborn\[PAK]_Male_Clothing\_merged.lsf
+Data\Public\Shared\Content\Assets\Characters\Dragonborn\[PAK]_Male_Clothing\_merged.lsx
+Data\Public\Shared\Content\Assets\Characters\Humans\[PAK]_MaleStrong_Armor\_merged.lsf
+Data\Public\Shared\Content\Assets\Characters\Humans\[PAK]_MaleStrong_Armor\_merged.lsx
+Data\Public\SharedDev\Content\Assets\Characters\Dragonborn\[PAK]_Male_Armor\_merged.lsf
+Data\Public\SharedDev\Content\Assets\Characters\Dragonborn\[PAK]_Male_Armor\_merged.lsx
+Data\Public\SharedDev\Content\Assets\Characters\Dragonborn\[PAK]_Male_Clothing\_merged.lsf
+Data\Public\SharedDev\Content\Assets\Characters\Dragonborn\[PAK]_Male_Clothing\_merged.lsx
+Data\Generated\Public\Elven_Weaponry_Dryad\Content\Assets\Characters\Humans\[PAK]_Female_Clothing\Merged.lsf.lsx
+Data\Generated\Public\Shared\Assets\Characters\Dragonborn\_Female\Resources\DGB_F_NKD_Body_A.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Dragonborn\_Female\__folder_managed_by_vortex
+Data\Generated\Public\Shared\Assets\Characters\_Models\Githyanki\Resources\__folder_managed_by_vortex
+Data\Generated\Public\Shared\Assets\Characters\_Models\Githyanki\_Female\__folder_managed_by_vortex
+Data\Generated\Public\Shared\Assets\Characters\_Models\HalfOrcs\_Female\__folder_managed_by_vortex
+Data\Generated\Public\Shared\Assets\Characters\_Models\Humans\Resources\__folder_managed_by_vortex
+Data\Generated\Public\Shared\Assets\Characters\_Models\Humans\_Female\__folder_managed_by_vortex
+Data\Generated\Public\Shared\Assets\Characters\_Models\Humans\_FemaleStrong\__folder_managed_by_vortex
+Data\Generated\Public\Shared\Assets\Characters\_Models\Humans\_Male\__folder_managed_by_vortex
+Data\Generated\Public\Shared\Assets\Characters\_Models\Tieflings\_Female\__folder_managed_by_vortex
+Data\Generated\Public\Shared\Assets\Characters\_Models\Tieflings\_FemaleStrong\__folder_managed_by_vortex
+Data\Generated\Public\Shared\Assets\Characters\_Models\_SharedAssets\SHARED_Atlas\__folder_managed_by_vortex
+Data\Generated\Public\Shared\Assets\Characters\_Models\_SharedAssets\SHARED_Skin\__folder_managed_by_vortex
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Humans\HUM_F_ARM_Orin\__folder_managed_by_vortex
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\_SharedAssets\SHARED_Skin\__folder_managed_by_vortex
+Data\Generated\Public\Shared\Assets\Characters\_Models\Dragonborn\_Female\Resources\__folder_managed_by_vortex
+Data\Generated\Public\Shared\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Bandit_A_Body.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Bandit_A_Collar.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Bandit_A_Long_Body.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Bandit_A_Pants.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Bandit_A_Scarf.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Bandit_A_Shoulderpads.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Bandit_B_Body.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Bandit_B_Collar.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Bandit_C_Body.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Bandit_C_Body_Accessories.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Bandit_D_Body.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Bandit_D_Body_Belt_A.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Bandit_D_Body_Belt_B.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Bandit_D_Jacket.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_BarbarianMagical_A_Gloves.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_BarbarianMagical_B_Gloves.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Barbarian_Karlach_A_Body.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Barbarian_Karlach_A_Footwear.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Barbarian_Karlach_A_Gloves.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Barbarian_Karlach_A_Pants.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_BG_Watch_A_Pants.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_BG_Watch_B_Pants.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_BG_Watch_Leather_A_Body.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_BG_Watch_Leather_B_Body.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_BG_Watch_Metal_A_Body.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Cult_Absolute_Belt_A.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Cult_Absolute_Belt_B.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Cult_Absolute_Body_A.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Cult_Absolute_Body_B.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Cult_Absolute_Body_C.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Cult_Absolute_Collar_A.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Cult_Absolute_Collar_B.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Cult_Absolute_Collar_C.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Cult_Absolute_Pants_A.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Cult_Absolute_Pants_B.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Cult_Absolute_Robe_Body_A.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Cult_Absolute_Robe_Body_A_Belt_A.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Cult_Absolute_Robe_Body_B.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Cult_Absolute_Robe_Body_C.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Cult_Absolute_Scarf_A.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Cult_Absolute_Skirt_A.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Cult_Absolute_Skirt_B.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Cult_Absolute_Tabard_A.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Daisy_Body.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Daisy_Cape.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Daisy_Pants.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Daisy_Shoulderpads.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Demon_A_Body.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Demon_A_Pants.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_DwarvenPlate_A_Body.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_DwarvenPlate_A_Pants.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_DwarvenPlate_A_Shoulderpads.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_EPI_Robe_Shar_Body_A.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_FlamingFist_Bandit_A_0_Body_Pin.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_FlamingFist_ChainMail_A_0_Shoulderpads.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_FlamingFist_Halfplate_A_0_Body.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_FlamingFist_Halfplate_A_0_Collar.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_FlamingFist_Halfplate_A_0_Gorget.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_FlamingFist_Halfplate_A_0_Shoulderpads.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_FlamingFist_Halfplate_A_0_Tabard.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_FlamingFist_Leather_Body.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_FlamingFist_Robe_Body.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_FlamingFist_Scalemail_Body.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Githyanki_HalfPlate_A_Gloves.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Githyanki_HalfPlate_B_Footwear.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Gloves_Cloth_A.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Gloves_of_Defense.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Hide_A_0_Body.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Hide_A_0_Pants.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Hide_A_1_Body.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Hide_A_2_Body.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Isobel_A_Pants.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Karlach_Epilogue_Player_Body.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Mindflayer_Skirt_A.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Padded_A_0_Body.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Padded_A_0_Body_Broken.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Padded_A_0_Pants_Broken.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Padded_A_1_Body.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Padded_A_2_Body.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Padded_A_2_Body_B.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Padded_A_Pants.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Platemail_A_0_Belt.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Platemail_A_1_Belt.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Platemail_A_1_Body.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Platemail_A_1_Pants.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Platemail_A_1_Shoulderpads.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Platemail_A_1_Skirt.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Platemail_A_2_Belt.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Platemail_A_2_Body.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Platemail_A_2_Pants.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Platemail_A_2_Shoulderpads.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Platemail_A_2_Skirt.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Platemail_B_Body.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Ravengard_A_Body.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Ravengard_A_Pants.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_RingMail_A_0_Body.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_RingMail_A_0_Skirt.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_RingMail_A_1_Body.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_RingMail_A_1_Skirt.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_RingMail_A_2_Body.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_RingMail_A_2_Skirt.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_RingMail_A_Pants.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_RingMail_B_Body.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_RingMail_B_Pants.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_RingMail_B_Skirt.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_RingMail_C_Skirt.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Robe_A_2_Body.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Robe_A_CloseQuarter.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Robe_E_Body.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Robe_E_Bracer.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Robe_Shar_Body_A.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Robe_Shar_Skirt.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Splint_Adamantine_Apron.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Splint_Adamantine_Belt.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Splint_Adamantine_Body.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Splint_Adamantine_Pants.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Splint_Adamantine_Sleeves.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Splint_A_0_Body.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Splint_A_1_Body.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Splint_A_1_Pants.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Splint_A_2_Body.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Splint_A_2_Pants.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Splint_A_Sleeves.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_StuddedLeather_A_0_Body.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_StuddedLeather_A_0_Pants.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_StuddedLeather_A_1_Body.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_StuddedLeather_A_1_Pants.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_StuddedLeather_A_1_Scarf.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_StuddedLeather_A_2_Body.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_StuddedLeather_A_Sleeves_A.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_StuddedLeather_A_Sleeves_B.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_StuddedLeather_A_Sleeves_C.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_StuddedLeather_B_Body.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_StuddedLeather_C_Body.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_StuddedLeather_Harper_Pin_A.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_StuddedLeather_Minsc_Body_A.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_CLT_Camp_Outfit_Laezel_Pants.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_CLT_Daisy_Dress_Accessories_Gale_God.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_CLT_Daisy_Playsuit_A.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_NKD_Body_Genital_A.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_NKD_Body_Genital_B.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_NKD_Body_Genital_B_flint_erect_l.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_NKD_Body_Genital_B_flint_erect_m.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_NKD_Body_Genital_B_flint_flaccid_l.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_NKD_Body_Genital_B_flint_flaccid_m.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Githyanki\_Female\Resources\__folder_managed_by_vortex
+Data\Generated\Public\Shared\Assets\Characters\_Models\HalfOrcs\_Female\Resources\__folder_managed_by_vortex
+Data\Generated\Public\Shared\Assets\Characters\_Models\Humans\_Female\Resources\__folder_managed_by_vortex
+Data\Generated\Public\Shared\Assets\Characters\_Models\Humans\_FemaleStrong\Resources\__folder_managed_by_vortex
+Data\Generated\Public\Shared\Assets\Characters\_Models\Humans\_Male\Resources\__folder_managed_by_vortex
+Data\Generated\Public\Shared\Assets\Characters\_Models\Humans\_MaleStrong\Resources\HUM_MS_ARM_Bane_Plate_Footwear_A.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Humans\_MaleStrong\Resources\HUM_MS_ARM_BarbarianMagical_A_Footwear.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Humans\_MaleStrong\Resources\HUM_MS_ARM_BarbarianMagical_B_Footwear.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Humans\_MaleStrong\Resources\HUM_MS_ARM_Barbarian_A_Footwear.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Humans\_MaleStrong\Resources\HUM_MS_ARM_Barbarian_A_Gloves.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Humans\_MaleStrong\Resources\HUM_MS_ARM_Barbarian_B_Footwear.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Humans\_MaleStrong\Resources\HUM_MS_ARM_Bard_Footwear.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Humans\_MaleStrong\Resources\HUM_MS_ARM_Bhaal_A_Gloves.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Humans\_MaleStrong\Resources\HUM_MS_ARM_Bhaal_Rags_Footwear.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Humans\_MaleStrong\Resources\HUM_MS_ARM_Bhaal_Rags_Gloves.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Humans\_MaleStrong\Resources\HUM_MS_ARM_Cloth_Magic_A_Gloves.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Humans\_MaleStrong\Resources\HUM_MS_ARM_Daisy_Footwear.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Humans\_MaleStrong\Resources\HUM_MS_ARM_Daisy_Gloves.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Humans\_MaleStrong\Resources\HUM_MS_ARM_Dark_Justiciar_A_Footwear.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Humans\_MaleStrong\Resources\HUM_MS_ARM_Dark_Justiciar_Gloves_A.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Humans\_MaleStrong\Resources\HUM_MS_ARM_Demon_A_Footwear.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Humans\_MaleStrong\Resources\HUM_MS_ARM_Demon_A_Gloves.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Humans\_MaleStrong\Resources\HUM_MS_ARM_Devils_Blacksmith_Footwear.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Humans\_MaleStrong\Resources\HUM_MS_ARM_Devils_Blacksmith_Gloves.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Humans\_MaleStrong\Resources\HUM_MS_ARM_DrowLeather_A_Footwear.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Humans\_MaleStrong\Resources\HUM_MS_ARM_Druid_B_Footwear.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Humans\_MaleStrong\Resources\HUM_MS_ARM_Druid_C_2_Body.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Humans\_MaleStrong\Resources\HUM_MS_ARM_Elven_ChainShirt_Glove.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Humans\_MaleStrong\Resources\HUM_MS_ARM_Footwear_Chainmail_A.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Humans\_MaleStrong\Resources\HUM_MS_ARM_Footwear_Cloth_A.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Humans\_MaleStrong\Resources\HUM_MS_ARM_Footwear_Cloth_B.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Humans\_MaleStrong\Resources\HUM_MS_ARM_Footwear_Cloth_C.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Humans\_MaleStrong\Resources\HUM_MS_ARM_Footwear_Cloth_D.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Humans\_MaleStrong\Resources\HUM_MS_ARM_Footwear_Cloth_E.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Humans\_MaleStrong\Resources\HUM_MS_ARM_Footwear_Cloth_F.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Humans\_MaleStrong\Resources\HUM_MS_ARM_Footwear_Cloth_G.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Humans\_MaleStrong\Resources\HUM_MS_ARM_Footwear_Cloth_H.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Humans\_MaleStrong\Resources\HUM_MS_ARM_Footwear_Leather_A.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Humans\_MaleStrong\Resources\HUM_MS_ARM_Footwear_Leather_B.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Humans\_MaleStrong\Resources\HUM_MS_ARM_Footwear_Leather_C.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Humans\_MaleStrong\Resources\HUM_MS_ARM_Footwear_Leather_D.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Humans\_MaleStrong\Resources\HUM_MS_ARM_Footwear_Leather_E.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Humans\_MaleStrong\Resources\HUM_MS_ARM_Footwear_Leather_F.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Humans\_MaleStrong\Resources\HUM_MS_ARM_Footwear_Metal_A.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Humans\_MaleStrong\Resources\HUM_MS_ARM_Footwear_Metal_B.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Humans\_MaleStrong\Resources\HUM_MS_ARM_Footwear_Metal_C.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Humans\_MaleStrong\Resources\HUM_MS_ARM_Footwear_Metal_D.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Humans\_MaleStrong\Resources\HUM_MS_ARM_Footwear_Metal_E.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Humans\_MaleStrong\Resources\HUM_MS_ARM_Footwear_Metal_F.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Humans\_MaleStrong\Resources\HUM_MS_ARM_Githyanki_HalfPlate_A_Footwear.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Humans\_MaleStrong\Resources\HUM_MS_ARM_Githyanki_Halfplate_B_Bracer_Gloves.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Humans\_MaleStrong\Resources\HUM_MS_ARM_Githyanki_HalfPlate_B_Footwear.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Humans\_MaleStrong\Resources\HUM_MS_ARM_Githyanki_HalfPlate_B_Gloves.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Humans\_MaleStrong\Resources\HUM_MS_ARM_Gloves_Leather_A.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Humans\_MaleStrong\Resources\HUM_MS_ARM_Gloves_Leather_B.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Humans\_MaleStrong\Resources\HUM_MS_ARM_Gloves_Leather_C.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Humans\_MaleStrong\Resources\HUM_MS_ARM_Gloves_Leather_D.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Humans\_MaleStrong\Resources\HUM_MS_ARM_Gloves_Leather_D_Sleeve.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Humans\_MaleStrong\Resources\HUM_MS_ARM_Gloves_Leather_E.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Humans\_MaleStrong\Resources\HUM_MS_ARM_Gloves_Leather_F.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Humans\_MaleStrong\Resources\HUM_MS_ARM_Gloves_Leather_G.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Humans\_MaleStrong\Resources\HUM_MS_ARM_Gloves_Leather_H.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Humans\_MaleStrong\Resources\HUM_MS_ARM_Gloves_Leather_I.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Humans\_MaleStrong\Resources\HUM_MS_ARM_Gloves_Metal_A.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Humans\_MaleStrong\Resources\HUM_MS_ARM_Gloves_Metal_D.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Humans\_MaleStrong\Resources\HUM_MS_ARM_Gloves_Metal_E.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Humans\_MaleStrong\Resources\HUM_MS_ARM_Gloves_Metal_F.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Humans\_MaleStrong\Resources\HUM_MS_ARM_Gloves_Metal_G.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Humans\_MaleStrong\Resources\HUM_MS_ARM_Gloves_Metal_H.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Humans\_MaleStrong\Resources\HUM_MS_ARM_Gloves_Metal_I.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Humans\_MaleStrong\Resources\HUM_MS_ARM_Gloves_Of_Archery.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Humans\_MaleStrong\Resources\HUM_MS_ARM_Gloves_Of_Missile_Snaring.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Humans\_MaleStrong\Resources\HUM_MS_ARM_Gloves_OgrePower.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Humans\_MaleStrong\Resources\HUM_MS_ARM_Gloves_Scalemail_A.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Humans\_MaleStrong\Resources\HUM_MS_ARM_Gloves_Shar_B.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Humans\_MaleStrong\Resources\HUM_MS_ARM_Gloves_Sock_A.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Humans\_MaleStrong\Resources\HUM_MS_ARM_Gortash_Footwear.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Humans\_MaleStrong\Resources\HUM_MS_ARM_Gortash_Gloves.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Humans\_MaleStrong\Resources\HUM_MS_ARM_HalfPlate_EndGame_Footwear.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Humans\_MaleStrong\Resources\HUM_MS_ARM_HalfPlate_EndGame_Glove.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Humans\_MaleStrong\Resources\HUM_MS_ARM_Hide_A_1_Body.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Humans\_MaleStrong\Resources\HUM_MS_ARM_Hide_A_Footwear.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Humans\_MaleStrong\Resources\HUM_MS_ARM_Hide_A_Gloves.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Humans\_MaleStrong\Resources\HUM_MS_ARM_Isobel_A_Footwear.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Humans\_MaleStrong\Resources\HUM_MS_ARM_Jaheira_Footwear.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Humans\_MaleStrong\Resources\HUM_MS_ARM_Jaheira_Gloves.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Humans\_MaleStrong\Resources\HUM_MS_ARM_Ketheric_Footwear_A.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Humans\_MaleStrong\Resources\HUM_MS_ARM_Ketheric_Gloves_A.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Humans\_MaleStrong\Resources\HUM_MS_ARM_Leather_A_Footwear.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Humans\_MaleStrong\Resources\HUM_MS_ARM_Magic_Monk_Footwear.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Humans\_MaleStrong\Resources\HUM_MS_ARM_Magic_Monk_Glove.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Humans\_MaleStrong\Resources\HUM_MS_ARM_Mindflayer_Footwear_A.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Humans\_MaleStrong\Resources\HUM_MS_ARM_Mindflayer_Gloves_A.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Humans\_MaleStrong\Resources\HUM_MS_ARM_Monk_A_Footwear.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Humans\_MaleStrong\Resources\HUM_MS_ARM_Monk_A_Gloves.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Humans\_MaleStrong\Resources\HUM_MS_ARM_Myrkul_A_Gloves.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Humans\_MaleStrong\Resources\HUM_MS_ARM_Myrkul_Plate_Footwear_A.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Humans\_MaleStrong\Resources\HUM_MS_ARM_Myrkul_Plate_Gloves_A.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Humans\_MaleStrong\Resources\HUM_MS_ARM_Myrkul_Plate_Gloves_C.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Humans\_MaleStrong\Resources\HUM_MS_ARM_Myrkul_Plate_Gloves_D.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Humans\_MaleStrong\Resources\HUM_MS_ARM_Nightsong_Footwear.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Humans\_MaleStrong\Resources\HUM_MS_ARM_Nightsong_Gloves.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Humans\_MaleStrong\Resources\HUM_MS_ARM_Padded_A_1_Body.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Humans\_MaleStrong\Resources\HUM_MS_ARM_Padded_A_Pants.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Humans\_MaleStrong\Resources\HUM_MS_ARM_Platemail_B_Footwear.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Humans\_MaleStrong\Resources\HUM_MS_ARM_ShadowDruid_Footwear.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Humans\_MaleStrong\Resources\HUM_MS_ARM_StuddedLeather_Minsc_Gloves_A.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Humans\_MaleStrong\Resources\HUM_MS_ARM_Umberlee_A_Gloves.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Humans\_MaleStrong\Resources\HUM_MS_CLT_Blacksmith_A_Gloves.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Humans\_MaleStrong\Resources\HUM_MS_CLT_Footwear_Cloth_B.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Humans\_MaleStrong\Resources\HUM_MS_CLT_Footwear_Cloth_C.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Humans\_MaleStrong\Resources\HUM_MS_CLT_Footwear_Leather_A.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Humans\_MaleStrong\Resources\HUM_MS_CLT_Gloves_Cloth_A.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Humans\_MaleStrong\Resources\HUM_MS_CLT_Gloves_Cloth_B.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Humans\_MaleStrong\Resources\HUM_MS_CLT_Gloves_Leather_A.GR2
+Data\Generated\Public\Shared\Assets\Characters\_Models\Tieflings\_Female\Resources\__folder_managed_by_vortex
+Data\Generated\Public\Shared\Assets\Characters\_Models\Tieflings\_FemaleStrong\Resources\__folder_managed_by_vortex
+Data\Generated\Public\Shared\Assets\Characters\_Models\_SharedAssets\SHARED_Atlas\Resources\Skin_Atlas_Head_SHR_Makeup_A_MSK2.DDS
+Data\Generated\Public\Shared\Assets\Characters\_Models\_SharedAssets\SHARED_Atlas\Resources\__folder_managed_by_vortex
+Data\Generated\Public\Shared\Assets\Characters\_Models\_SharedAssets\SHARED_Skin\Resources\SKIN_Shared_Scars_MSK.dds
+Data\Generated\Public\Shared\Assets\Characters\_Models\_SharedAssets\SHARED_Skin\Resources\__folder_managed_by_vortex
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Astarion_Body.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Astarion_Pants.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Astarion_Shirt.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Astarion_Shoulderpads.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_BarbarianMagical_A_Belt.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_BarbarianMagical_A_Body.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_BarbarianMagical_A_Chest.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_BarbarianMagical_A_Pants.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_BarbarianMagical_B_Body.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_BarbarianMagical_B_Chest.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_BarbarianMagical_B_Pants.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Barbarian_A_Body.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Barbarian_A_Pants.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Bard_BodyBot.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Bard_BodyTop.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Bard_Pants.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Bard_Sleeves.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Bhaal_A_Gloves_Bandages.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Bhaal_Rags_Body.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Bhaal_Rags_Pants.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_BreastPlate_A_0_Body.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_BreastPlate_A_1_Body.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_BreastPlate_A_2_Body.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_BreastPlate_A_Pants.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Cape_Collector.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Cape_EndGame_Robe_A.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Cape_Long_A.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Cape_Long_HidingCritical.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Cape_Protection.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Cape_RedPrince.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Cape_Short_A.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Cape_Short_HidingCritical.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_ChainMail_A_0_Body.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_ChainMail_A_0_Shoulderpads_A.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_ChainMail_A_0_Shoulderpads_B.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_ChainMail_A_1_Body.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_ChainMail_A_1_Shoulderpads.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_ChainMail_A_2_Body.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_ChainMail_A_2_Shoulderpads.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_ChainMail_A_Pants.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Chainshirt_A_0_Body.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_ChainShirt_A_1_Body.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_ChainShirt_A_1_Shoulderpads.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_ChainShirt_A_2_Body.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_ChainShirt_A_2_Pants.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_ChainShirt_A_2_Shoulderpads.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_ChainShirt_A_Pants.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Chainshirt_Shadowheart_A_Body.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Chainshirt_Shadowheart_A_Sleeves_A.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Chainshirt_Shadowheart_A_Sleeves_B.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Cloth_Magic_A_Bandage.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Cloth_Magic_A_Chest.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Cloth_Magic_A_Gloves.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Cloth_Magic_A_Pants.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Cloth_Magic_A_Pieces.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Cloth_Magic_B_Chest.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Cloth_Magic_B_Pants.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Dark_Justiciar_A_0_Body.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Dark_Justiciar_A_Pants.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Dark_Justiciar_Damaged_A_0_Body.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Devils_Blacksmith_Body.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Devils_Blacksmith_Gloves.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Devils_Blacksmith_Pants.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_DrowLeather_A_Body.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_DrowLeather_A_Bracers.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_DrowLeather_A_Pants.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_DrowLeather_A_Shoulderpads.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_DrowLeather_B_Body.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_DrowLeather_B_Pants.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_DrowLeather_B_Shoulderpads.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_DrowLeather_C_Body.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_DrowLeather_C_Shoulderpads.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Druid_A_Body.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Druid_A_Body_Leaves.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Druid_A_Bracers.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Druid_B_1_Pants.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Druid_B_2_Pants.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Druid_B_Bracers.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Druid_C_2_Body.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Druid_C_2_Sleeve.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Elven_ChainShirt_Body.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Githyanki_HalfPlate_A_Body.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Githyanki_HalfPlate_A_Footwear.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Githyanki_HalfPlate_A_Pants.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Githyanki_HalfPlate_A_Shoulder.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Githyanki_HalfPlate_B_Body.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Githyanki_Halfplate_B_Bracer_Gloves.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Githyanki_HalfPlate_B_Pants.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Githyanki_HalfPlate_B_Shoulder.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Gloves_Shar_B.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Gortash_Body_Jacket.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Gortash_Body_Skirt.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Gortash_Footwear.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_HalfPlate_A_1_Body.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_HalfPlate_A_2_Body.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_HalfPlate_A_2_Body_Shoulderpads.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_HalfPlate_A_Pants.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_HalfPlate_EndGame_Body.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_HalfPlate_EndGame_Footwear.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_HalfPlate_EndGame_Glove.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_HalfPlate_EndGame_Pants.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Hide_Druid_Body_2.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Isobel_A_Body.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Isobel_A_Robe_Body.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Isobel_A_Robe_Skirt_B.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Jaheira_Gloves.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Jaheira_Pants.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Jaheira_Robe.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Jaheira_Skirt.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Ketheric_Body_A.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Ketheric_Pants_A.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Ketheric_Shoulderpads_A.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Laezel_Githyanki_HalfPlate_A_Body.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Laezel_Githyanki_HalfPlate_Broken_A_Body.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Leather_A_1_Body.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Leather_A_1_Kneepad.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Leather_A_1_Pants.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Leather_A_1_Shoulderpads.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Leather_A_2_Body.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Leather_A_2_Pants.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Leather_A_2_Shoulderpads.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Leather_A_2_Sleeves.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Leather_A_Body.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Leather_A_Pants.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Leather_A_Sleeves.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Magic_Monk_Body.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Magic_Monk_B_Body.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Magic_Monk_Glove.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Magic_Monk_Pants.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Magic_Monk_Pants_Scarf.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Mindflayer_Body_A.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Mindflayer_Footwear_A.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Mindflayer_Gloves_A.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Mindflayer_Pants_A.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Monk_A_Body.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Monk_A_Gloves.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Monk_A_Pants.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_NightsongPrison_Body.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_NightsongPrison_Pants.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Nightsong_Body.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Nightsong_Shoulder.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Orin_Body.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Orin_Jewelry.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Orin_Pants.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Robe_A_2.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Robe_A_Body.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Robe_B_2_Body.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Robe_B_Body.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Robe_B_Wizard_Body.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Robe_C_0_Body.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Robe_C_1_Body.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Robe_C_2_Body.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Robe_C_3_Body.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Robe_C_Bracers.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Robe_C_Sleeves.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Robe_C_UnderShirt.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Robe_D_Body.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Robe_EndGame_A_Body.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Robe_Lorroakan_A_Body.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Robe_Lorroakan_A_Bracer.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Robe_Lorroakan_Body.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Robe_Lorroakan_Bracer.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Robe_Umberlee_A.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Robe_Umberlee_A_Underwear_A.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Scalemail_Adamantine_A_Body.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Scalemail_Adamantine_A_Pants.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Scalemail_Adamantine_A_Sleeves.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Scalemail_A_0_Body.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Scalemail_A_0_Cloth.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Scalemail_A_1_Body.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Scalemail_A_2_Body.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Scalemail_A_2_Shoulderpads.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Scalemail_A_Kneepads_A.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Scalemail_A_Pants_A.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Scalemail_A_Pants_B.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Scalemail_B_0_Body.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Scalemail_B_0_Cloth.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_Scalemail_Paladin_Body.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_ARM_ShadowDruid_Footwear.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_CLT_Bard_Belt_A.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_CLT_Bard_Body_A.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_CLT_Bard_Pants_A.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_CLT_Belt_B.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_CLT_Blacksmith_A_Pants.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_CLT_Camp_Citizen_Shirt_B.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_CLT_Camp_Citizen_Shirt_B_Mesh.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_CLT_Camp_Deva_A_Body_A.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_CLT_Camp_Halsin_Body.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_CLT_Camp_Jaheira_Body_A.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_CLT_Camp_Jaheira_Pants_A.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_CLT_Camp_Karlach_A_Pants.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_CLT_Camp_Minsc_Body.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_CLT_Camp_Minsc_Body_Ragged.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_CLT_Camp_Minsc_Pants_A.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_CLT_Camp_Minsc_Pants_B.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_CLT_Camp_Outfit_Astarion_Body.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_CLT_Camp_Shar_Body.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_CLT_Camp_Shar_Pants.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_CLT_Camp_Shirt_A.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_CLT_Cape_Long_B.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_CLT_Cape_Long_C.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_CLT_Cape_Long_C_1.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_CLT_Cape_Long_C_Poison.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_CLT_Cape_Long_D.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_CLT_Circus_Pants_D.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_CLT_Daisy_Dress_A.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_CLT_Daisy_Dress_A_Accessories.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_CLT_Daisy_Dress_Cape
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_CLT_Daisy_Dress_Cape.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_CLT_Doublet_Rich_A.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_CLT_Doublet_Rich_B_Twitch.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_CLT_Doublet_Rich_C_Body.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_CLT_Doublet_Rich_C_Skirt_A.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_CLT_Dragonborn_Underwear_A.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_CLT_Drow_Body_A.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_CLT_Dwarves_Underwear_A.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_CLT_Elves_Underwear_A.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_CLT_Footwear_Leather_A.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_CLT_Githyanki_Underwear_A.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_CLT_Githyanki_Underwear_B.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_CLT_Gnomes_Underwear_A.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_CLT_Halflings_Underwear_A.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_CLT_Halforcs_Underwear_A.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_CLT_Humans_Collar_A.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_CLT_Humans_Pants_A.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_CLT_Humans_Underwear_A.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_CLT_Humans_Underwear_C.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_CLT_Incubus_Underwear_A.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_CLT_Incubus_Underwear_B.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_CLT_Jacket_E.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_CLT_MiddleClass_Body_B.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_CLT_MiddleClass_Body_C.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_CLT_MiddleClass_Body_C_Sleeveless.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_CLT_Pants_A.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_CLT_Pants_B.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_CLT_Pants_C.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_CLT_Pants_Courtesan_A.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_CLT_Pants_D.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_CLT_Pants_F.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_CLT_Pants_H.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_CLT_Pants_H_Twitch.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_CLT_Refugees_Jacket.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_CLT_Refugees_Pants.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_CLT_Refugees_Shirt_A.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_CLT_Refugees_Shirt_A_1.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_CLT_Rich_D_Body.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_CLT_Rich_D_Pants.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_CLT_Shar_Underwear_A.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_CLT_Shirt_A.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_CLT_Shirt_C.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_CLT_Tieflings_Underwear_A.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_CLT_Tunic_B.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_NKD_Body_A.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_NKD_Body_Leaf_A.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_NKD_Tail_A.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_NKD_Tail_B.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_NKD_Tail_C.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Dragonborn\_Male\Resources\DGB_M_Nurse_A_Legs_Bandages.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Humans\HUM_F_ARM_Orin\Resources\__folder_managed_by_vortex
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Humans\_MaleStrong\Resources\HUM_MS_ARM_Astarion_Shirt
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Humans\_MaleStrong\Resources\HUM_MS_ARM_Bane_Plate_Footwear_A.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Humans\_MaleStrong\Resources\HUM_MS_ARM_Bhaal_A_Gloves.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Humans\_MaleStrong\Resources\HUM_MS_ARM_Bhaal_Rags_Footwear.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Humans\_MaleStrong\Resources\HUM_MS_ARM_Bhaal_Rags_Gloves.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Humans\_MaleStrong\Resources\HUM_MS_ARM_Cloth_Magic_A_Gloves.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Humans\_MaleStrong\Resources\HUM_MS_ARM_Devils_Blacksmith_Footwear.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Humans\_MaleStrong\Resources\HUM_MS_ARM_Devils_Blacksmith_Gloves.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Humans\_MaleStrong\Resources\HUM_MS_ARM_Druid_C_2_Body.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Humans\_MaleStrong\Resources\HUM_MS_ARM_Elven_ChainShirt_Glove.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Humans\_MaleStrong\Resources\HUM_MS_ARM_Githyanki_HalfPlate_A_Footwear.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Humans\_MaleStrong\Resources\HUM_MS_ARM_Gloves_Leather_D_Sleeve.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Humans\_MaleStrong\Resources\HUM_MS_ARM_Gortash_Footwear.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Humans\_MaleStrong\Resources\HUM_MS_ARM_Gortash_Gloves.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Humans\_MaleStrong\Resources\HUM_MS_ARM_HalfPlate_EndGame_Footwear.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Humans\_MaleStrong\Resources\HUM_MS_ARM_HalfPlate_EndGame_Glove.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Humans\_MaleStrong\Resources\HUM_MS_ARM_Isobel_A_Footwear.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Humans\_MaleStrong\Resources\HUM_MS_ARM_Jaheira_Footwear.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Humans\_MaleStrong\Resources\HUM_MS_ARM_Jaheira_Gloves.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Humans\_MaleStrong\Resources\HUM_MS_ARM_Ketheric_Footwear_A.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Humans\_MaleStrong\Resources\HUM_MS_ARM_Ketheric_Gloves_A.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Humans\_MaleStrong\Resources\HUM_MS_ARM_Magic_Monk_Footwear.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Humans\_MaleStrong\Resources\HUM_MS_ARM_Magic_Monk_Glove.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Humans\_MaleStrong\Resources\HUM_MS_ARM_Mindflayer_Footwear_A.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Humans\_MaleStrong\Resources\HUM_MS_ARM_Mindflayer_Gloves_A.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Humans\_MaleStrong\Resources\HUM_MS_ARM_Monk_A_Footwear.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Humans\_MaleStrong\Resources\HUM_MS_ARM_Monk_A_Gloves.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Humans\_MaleStrong\Resources\HUM_MS_ARM_Myrkul_A_Gloves.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Humans\_MaleStrong\Resources\HUM_MS_ARM_Myrkul_Plate_Footwear_A.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Humans\_MaleStrong\Resources\HUM_MS_ARM_Myrkul_Plate_Gloves_A.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Humans\_MaleStrong\Resources\HUM_MS_ARM_Myrkul_Plate_Gloves_C.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Humans\_MaleStrong\Resources\HUM_MS_ARM_Myrkul_Plate_Gloves_D.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Humans\_MaleStrong\Resources\HUM_MS_ARM_Nightsong_Footwear.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Humans\_MaleStrong\Resources\HUM_MS_ARM_Nightsong_Gloves.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Humans\_MaleStrong\Resources\HUM_MS_ARM_StuddedLeather_Minsc_Gloves_A.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Humans\_MaleStrong\Resources\HUM_MS_ARM_Umberlee_A_Gloves.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\Humans\_MaleStrong\Resources\HUM_MS_CLT_Footwear_Cloth_C.GR2
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\_SharedAssets\SHARED_Skin\Resources\Skin_Atlas_Body_DGB_Illithid_A_MSK.DDS
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\_SharedAssets\SHARED_Skin\Resources\Skin_Atlas_Head_DGB_Illithid_A_MSK.DDS
+Data\Generated\Public\SharedDev\Assets\Characters\_Models\_SharedAssets\SHARED_Skin\Resources\__folder_managed_by_vortex
+Data\Generated\Public\Shared\Assets\Characters\_Models\Dragonborn\DGB_M_NKD\DGB_M_Body_A\Resources\DGB_M_NKD_Body_Genital_B_CTLO.dds
+Data\Generated\Public\Shared\Assets\Characters\_Models\Dragonborn\DGB_M_NKD\DGB_M_Body_A\Resources\DGB_M_NKD_Body_Genital_B_DMSK.dds
+Data\Generated\Public\Shared\Assets\Characters\_Models\Dragonborn\DGB_M_NKD\DGB_M_Body_A\Resources\DGB_M_NKD_Body_Genital_B_HMVY.dds
+Data\Generated\Public\Shared\Assets\Characters\_Models\Dragonborn\DGB_M_NKD\DGB_M_Body_A\Resources\DGB_M_NKD_Body_Genital_B_MSK.dds
+Data\Generated\Public\Shared\Assets\Characters\_Models\Dragonborn\DGB_M_NKD\DGB_M_Body_A\Resources\DGB_M_NKD_Body_Genital_B_NM.dds
+
+-------------------------
+Files in Mods folder 1021
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\(PATCH) LODDeathbornRace_Fluffy Tiefling Tails by FluffySpider.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\(PATCH) LODDeathbornRace_Myky's Head.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\(PATCH) LODDeathbornRace_Tav's Hair Salon by Toarie.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\(PATCH) LODDeathbornRace_Wings and Halos by Ren.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\(PATCH) LODRebornRace_ Hair Mixer by Leminnsky.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\(PATCH) LODRebornRace_Alternate Horns 1.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\(PATCH) LODRebornRace_Alternate Horns 2.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\(PATCH) LODRebornRace_Alternate Horns 3.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\(PATCH) LODRebornRace_Alternate Horns Thedas.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\(PATCH) LODRebornRace_EOTB by lobotor.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\(PATCH) LODRebornRace_Kylin_Horns by kylin3.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\(PATCH) LODRebornRace_Silver's Hair Mixer by silversorceress.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\(PATCH) LODRebornRace_Silver's Hair Pack 1 by silversorceress.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\(PATCH) LODRebornRace_Silver's Hair Pack 2 by silversorceress.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\(PATCH) LODRebornRace_Strong Female Heads by Dufresne12.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\(PATCH) LODRebornRace_Vemperen Other Head Fixed.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\(PATCH) LODRebornRace_Vesnelle Hairpack 1.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\(PATCH) LODRebornRace_Vesnelle Hairpack 2.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\(PATCH) LODRebornRace_Vesnelle Hairpack 3.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\(PATCH) LODRebornRace_Vesnelle Hairpack 4.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\(PATCH) LODRebornRace_xx's New Female Head by csxx520.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\1HCrossbowsonhips.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\2024tiefling_ab8e869e-67c3-5ba-bk0v.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\52_6b4f5f5d-5870-989f-bca4-4d0-ettd.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\5e Spells Compatibility Patch.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\5eSpells.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Aardi_ChestofPresents_08aaab4b-03b9-5dc1-bbc7-cdd80ff2084e.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Aardi_KnightsandDames_194a7429-5b34-7d68-06ee-494607e165e4.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Aardi_WingsCharacterCustomisation_d07015de-33a8-6ee9-cda2-571c7bf39008.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\aasimarracetest1_ff9fc565-0385-9ptz.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\AbdirakRedone_8f9915d5-17fe-4d2d-9dc8-d54a61e6211f.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\AberrationEyesAlt.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\AB_Feat1Level.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\act1_capes_139ee212-9e2c-78ef-7pgb.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\AdditionalBackgrounds_7ea9ff7a-844a-8892-32de-675bfa75bea8.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\additionalfeats4_3a50d7be-170e-3a3p.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\addonbetterinventoryui_8c7d340-3bzc.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\AdvancedTTSpells_fa49db03-caa7-49c8-7c76-e6c38b60267a.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Aeterna_Amantes_Poses_2c8daa8e-cf93-2a88-ce81-c80f03509102.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\AgileArmor.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\akelka_dgb_armor_443e6d35-4d40-8iii.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\alfirajoinstheparty_3539eba9-6-6gki.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\AlfiraRedone_1df474ce-2626-1623-d334-0b9c47b903d7.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\AlfiraRoseBard_v5fix_a7fa7eaa-010c-4da7-ab93-88e66c6ae35d.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\AlfiraTheRoseBard_98ccca8b-2898-a07a-d02a-2544bd4eca99.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Aloija_New_Heads_8c611d4b-75d9-40eb-ad61-15f898396e12.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Aloija_New_Horns_192f57e4-a961-47be-ab94-e70042f9d211.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\AlternateHuman_c9161efc-3a6f-9ab0-bb6f-64aa069ac23f.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\alt_horns_for_tiefs_aaa2e08f-9-3eqw.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Alt_Tief_Legs.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Alt_Tief_Legs_Tattoos_Patch.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\AMoreHeroicHeroism.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\AngelOutfitBDO.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\animationunlocker_7131033f-821-4yaf.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\AppearanceEditEnhanced.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\AppearanceEditOrigins.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\ApprovalCheat.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\AradinAndCrewRedone_584b99e3-cd4c-49a0-32c1-8d4881aac7be.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\ArajOblodraEdits_0d573c92-b966-c978-765c-3cbc4cb753d4.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\ArcanePresets @SN.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Ardeo Jawbone - Tut Chest Addon.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\AscendedWings_3e318204-5535-bb0a-2157-494b71fba26f.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\asgardianpantheon_f10bc923-075-4zxg.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Asgorath_Chaos_Sorcerer_SHV.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Astarion_as_Dragonborn_EL_be741b6f-83d7-3c47-12c1-b81af59dc1ab.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Astarion_as_Dragonborn_Ruby_AkELkA_fde35f51-e558-9e2e-1ab0-1dfe7b3e593b.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Astral Fury - Lae'zel Portrait.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\astralelves_d829bc1a-b101-145f-4el8.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\ASTRLfangandclaw.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\ASTRLhaircolors.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\ASTRL_FluffyEars.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\ASTRL_FluffyEars_BeardSlot.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\atest_40b6ce14-5d96-f7f9-286b-b7dr.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\AtlasArmor.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\AuntieEthelRedone_c56b3143-1ca9-8194-ede9-f151aa65916d.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\auraofhatefix_7577e9b5-e865-d5-0ods.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\auraofthemaster_8ec6af83-245c-dnuc.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\AuriesAstaria_347f878a-f709-5339-c94a-007b245f576f.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\AutoVeils.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\AV Item Shipment Framework.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Awakened Spear of Selune.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\AW_Cursed_Weapons.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\AylinRedone_ff85798b-3784-d129-2a7e-0ac6b12730e5.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\AYU_BDO_Hemomancer_46a69b85-654c-d1f7-7f8b-6b415fd855e6.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Aza_BetterShadowHound.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\aza_bsg_gale_32378f72-9a6a-960-m8mr.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Aza_BSG_Wyll_70287851-85c4-2882-b065-5b6a14351e0f.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\aza_laezel_appearance_58fcb060-7xxh.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\aza_laezel_bettergear_b637575e-a4c7.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\aza_minthara_redesign_761958a6-8w0y.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\aza_npcre_cazador_blossom_1def-7sj9.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\aza_npcre_churchofshar_full_51-7ile.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\aza_npcre_gortashbeard_498e72b-1gjy.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\aza_npcre_gortash_4bf296c4-9e1-a78a.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\aza_npcre_mystraalt_d3edcc92-8-37ia.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\aza_npcre_orin_4aa8dc34-915c-f-d0ka.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\aza_npcre_theemeraldgrove_74cb-6mnq.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Aza_NPCre_VampireSpawns.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\aza_npcre_waukensinn_a74d34b5-eod4.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\aza_npcre_zhentarimhideout_77b-3nvs.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\aza_orin_npcre-makeover_mashup-awwj.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\aza_shart_halfplate_edec7b9d-0-eofu.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\backgrounds_enhanced_a70761ef-6rra.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\backgrounds_unlocked_e3d00bd4-bfgd.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\bahamutdice_278522b6-45bb-e3e5-b2p8.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Baldur's Baddies.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\barbariansubclasses5ecombined_-a1gz.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\BarcusWrootNewThreads_8ebb3957-569e-2991-c97e-586b47465ce4.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\bardcreationcollege_ee77fc46-b-4lcs.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\BareDryad_3f40ed72-afe7-b307-c56d-a63261cd84d6.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\BasketEquipmentNSFW.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\BasketEquipmentSFW.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\battlemage_60dad88a-5248-24a3-5xkj.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\BB26DragonbornSubraceExpansion(Fizbans).pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\bb_ranger_equipment_b43e03e4-0-1m5y.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\BCBPak.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\BCBUniqueTav.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\bc_noble_knight_armour_9e16a81-fafa.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\bds_moonlit_circlet_adb83b60-6-exvn.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\beards_aff0c400-ef4e-bc46-c255-69dx.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\BeastFolk -  Meet Everdawn Patch.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\BeastFolk - Bunny Ears Patch.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\BeastFolk - EotB Patch.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Beastfolk - Feline Patch.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\BeastFolk - Fluffy Ears Patch.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\BeastFolk - Fox Ears Patch.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\BeastFolk - Silvers Hair Patch.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\BeastFolk - Tav's Hairpack Patch.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\BeastFolk - Vemperens Heads Patch.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Beastfolk - Vulpine Patch.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\BeastFolk - xx's New Female Head Patch.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\BeastFolk - Yves Hair Gallery Patch.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\BeastFolk.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\BetterGods.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\betterinventoryui_6b585be8-ed7-bplo.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\bettertopbar_d9582df8-6eef-a75-4cx6.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Beyond_Divine_Smite_9c4c253b-99ef-e03a-df13-6ba4e50f1637.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\BG3AF.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\BG3SX AnimAddon.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\BG3SX.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Birthsigns.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\black_hair_267dbce6-3e1c-a413-46a9.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\BLDF_BloodFighter_e0004bd3-90ee-5cc3-79ad-1c05ca6c6b0d.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\bloodhunter_e66a17aa-b5f7-6ba5-72vh.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\BloodMoon_GlowEyes.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Bloody Star - Astarion Portrait.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\blood_mage_beef80a7-ba4c-c07b-gmzx.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\BM_Wukong_Staff.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\BodyTattoo @SN.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\bondsunspoken_fd94440f-d0aa-4149-e27e-6ef93788c136.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\bookofdruids_36134629-de40-94c-0fzy.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\bookofsorcerers_dd4845b6-a1fa-lzxd.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Box Of Necklaces.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\BreastyDragonbornKarlach_83d52091-14fc-6162-16ae-034daebd9d36.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\breastytattoos_8bc88668-3379-a-0aio.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\BSMDraupnirSpearKratos_0956bdf0-e252-1cb9-a21a-328c1c56ee18.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\BSMDraupnirSpearNI_dc427fb1-abb9-89a6-dd72-409f8f68d0e5.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\bsm_monkset_shadowmonk_d6ca629-5y8z.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\BunnyEars.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\BW_Lovely_Dresses_4cecbeb1-b06d-2260-3f03-05123555a26f.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\cacophony_2bba6bfa-1da1-bc23-9-2lux.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\campclothes_e34f4a47-7015-bbd5-3lva.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\carianmoonsorcery_2a5f226a-406-d1et.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\carry_weight_extra_5576e2a6-06-3eou.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\CatGlowEyes.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\CazadorSilverWingsEdition_59ae62b0-fd80-1309-7de0-fe5b8a2243a5.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\CBR_CitizenOutfits.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\CBR_MOXI_Scene_Library.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\CBR_Romance.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\CCEE_de58d193-9a32-7db1-de7c-69e4e55b4002.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\ccrwn_pearl_47e3c758-7c22-bbac-ak8u.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\ccrwn_rathgor_34d5ad47-7a9a-c5-e19t.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\ccrwn_vexa_260c40ae-1c11-fd88-7dl5.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\cc_sorcerer_equipment_8ead7f8f-0goq.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\CelestialAndShadowBlades_9a8c0286-59b1-a81b-881a-7f4a7ead1154.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\CE_WitchElf.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\champion_da_subclass_37284f66-ewun.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\CHAR_Barbie_32424459-d5df-c7c5-dbff-7544491cb9bf.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\cheatersring_2d1ca631-35dd-3af-2luo.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\cheatsetsoffaerun_dc04ccf0-9b2-6jzg.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\cheese_ce702e13-9c77-8cf0-fb1e-d18w.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\chimeraprojectmain_beb20cb9-83-afkm.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\ChronurgyMagic.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\ChronurgyMagic5eSpells.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\circleofblood_037df947-34fd-cb-73eu.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\circleofstars_1f7b0a82-18ad-e2-7wul.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\circleoftheclaws_0016c62c-5c8c-3kza.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\circleofwinter_b8c4eb4c-4b51-4-11kt.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\circle_of_the_sea_standalone_5-ew1u.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\ck_hair_collection_b5c10147-99-2czd.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\class_dragonslayer_644b2b82-a8-6lsw.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Clean & Furnished - Act I - Arcane Tower.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Clean & Furnished - Act I Camp - Wilderness.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Clean & Furnished - Act II Camp - Cursed Land - V 1.1.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Clean & Furnished - Act III - Slums 1.2.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Clean & Furnished - Camp Act III - Rivington.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Clean and Furnished - Last Light Inn.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\cleardice_dbb2ac98-0602-1fc5-2-bfy4.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\clericsubclasses5ecombined_a64-b6qy.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Clothing Physics Repair Patch For Mix armour II.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Clothing Physics Repair Patch For Mix armour.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\ClothMorphBCB.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\ClothMorphRuntime.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\ClothMorphSCO.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\CL_Dastardly Accoutrements - Rogue Gear.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\CL_Dr Odd - Mage Gear.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\CL_IntoTheWoods.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\CL_Magic_and_Might_MageGear.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\cl_piratequeen_2c2cebbd-1fc0-b-0yzv.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\cl_shadowheart_gear_13cca0f0-d-ie18.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\collegeofdancephb2024_442d5b05-4mj8.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\collegeofeloquence_62c6c6cc-65-jqrp.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\CombatBodysuit_AscendantOne_Artemis.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\CombatBodysuit_Core.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\CommunityLibrary.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Companion Beds - Elfsong - Selune.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Companion Tents - Selune.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\CompatibilityForOfficialClass.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\CompatibilityFramework.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\configurablepartylimit_33c1de8-bwds.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\ConquerorsOfFaerun.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\cosmicboaaal_c3d81d68-1b0b-036-9aw0.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\cosmic_sorcerer_d5ebffad-34aa-4byt.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\covenelfwitchelfrace_94a1ff35-4d1k.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\crystal_crown_7a8d7a63-07c7-81-1onw.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\crystal_crown_dmh_9e4d5d97-3b3-3rxt.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Customized -ElfSong Camp - Original Song 1.2.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\DaddyKMommaWyll.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Daija Head Mod.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\darcher_5cb691ff-7296-7dab-f77-0tef.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Dark Urge Tent.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\darkknight_30419b5d-5943-c56e-jzrs.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\DART (Dialogue and Reactivity Tags) Framework.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\DaughterofLolthChosen_e64e2e53-92c3-444e-a374-0d6638ed4e99.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\deathknightmorefeats_7a5889aa-16no.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\deathknight_0326bc72-6c64-5fc1-1xwj.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\DebugBook_af8f78f6-2cda-1958-e5a0-1f673f2c152b.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Deity Expansion.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\deknght_f2c1318b-b093-da32-888-4tid.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\demigodsrebirthed_d9d183d4-338-1moq.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\demonhunter_28d085ef-620b-a5bd-aic8.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\DemonPlayerRace.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\DemonPlayerRaceCC.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\DevaEdits_42215c02-cdeb-8a6e-2d15-fe345815504c.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\devilknight_352b2d9b-c8ef-c700-6vuf.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\devilmaycry_4b41cb1b-3d9d-3037-fxyb.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\de_demigod_2f716cbb-4315-4923-b6io.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\dfhairpack_da0b99ca-4406-49c1-5j1f.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\DGB_Body_AkELkA_533a435e-8c13-bc21-7cfc-48c3a322e29a.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\DGB_Body_AkELkA_ATCH_BRST_A_889057d6-c227-1ac6-120f-f7735001842c.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\dgb_body_akelka_extra_a_27cfc9-4wbt.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\DGB_Body_AkELkA_Extra_A_Tattoo_A_d8d772fb-fea9-ef06-86f2-d067d6714b34.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\dgb_body_uni_akelka_f9ad1b39-b-7hku.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\DGB_Body_Uni_AkELkA_Vanilla_1476422c-313a-a569-fe43-0660b37cee93.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\dgb_body_uni_hairtab_akelka_d9-chdk.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\dgb_ea_m_h1_horns_d319af2e-34e-0ihw.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\DGB_Fly_Potions_1db352a7-09b8-21be-2af4-5f15c96140cd.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\dgb_no_crest_e665cae5-687a-0cf-ge4y.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\DGB_NPC_Heads_HUM_Weights_AkELkA_d38b29fc-44ab-2017-6de0-aa8241e9ba40.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\dgb_quill_to_pearl_fda50f1d-3e-5kgq.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\dgb_slayer_assets_fd3e90d4-135-c8t5.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\dgb_texture_fix_akelka_a6e0870-eano.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\dgb_wings_extra_v1_772a636f-76-0fqa.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\dgb_wings_flight_lvl1_patch_e3-5rev.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\dgb_wings_pack_akelka_a04b5d77-5paq.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\dh_featsonevenlvl_4f5c0a83-4e6-4pip.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\diamonddices_621b50e9-9ffb-382-7ccm.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Dint999_Hairstyles_69b3279a-d5c0-9bf3-67da-823ec359b44a.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Divine Allegiance.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\DivineSoulCompat20.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Divine_Set.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\dlc-items-remastered_78cbf5b6-7fl2.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\DmC_7268f5da-bfc1-3cfd-2677-4108d7c39b7e.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\dmh_pearl_a27c9903-5a2d-0444-4-cxtr.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\dmh_rathgor_55e52017-cc06-2d9e-8cfl.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\dmh_vexa_18119da1-cad4-6d77-73-6frx.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\dnd2024_897914ef-5c96-053c-44a-gm93.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\dnd_expanded_93dc5505-2038-baa-0vlf.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\dominatedice_84b6cd2c-1ee5-c1c-fq91.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Doom Armor CLWSTP Addon.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Doom Armor SBBF.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Doom Armor Tutorial Chest Addon.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Doom Armor.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Dovahkiin.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\dragonborn2024_23641b0c-2793-c-7r8w.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\dragonbornbreathchanges_0e8322-bw02.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\dragonbornwings_221405a6-aa9c-6z6q.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Dragonborn_children_AkELkA_efef3be3-a397-4c32-5ebf-5505a2006843.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Dragonborn_children_Yenna_40197093-6462-f08e-ea30-a3adb42658aa.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\dragonborn_extra_assets_colors-0rrb.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\dragonborn_extra_tabs_a095fce4-28rh.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Dragonborn_Extra_Tabs_EBT_AkELkA_646e5ff9-350d-ec39-1cde-90c765414288.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\DragonFlameRegalia.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\dragonknightclass_f5bac3b0-ba8-ddls.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\dragonknight_92443af9-d8c9-cbf-7irb.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\dragontamer_d5fe8e91-2f5b-3d7e-et1k.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Dragovian_991aeef6-51ab-cdee-4808-00dae49b440c.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Drakewarden.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\DrowDress.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\drowleatherbootsforminthara_d6-ee3s.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\DrowTwinsEdits_35006b75-5613-e5a0-fd74-1f7d34e70f9e.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Drow_Weaponry_Axes.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Drow_Weaponry_Fencer.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Drow_Weaponry_Great_Scimitars.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Drow_Weaponry_Handcrossbows.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Drow_Weaponry_Rapier.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\DruidsRedone_1aafa4f3-820c-43dc-9887-2d7f7f007673.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\druidwildshapeaddons_patch8_11-auzq.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Dual Wield Overhaul.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\DualWieldTwohandedWeapons.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\DukeStelmaneEdits_ddaca6ab-7cfb-6f2c-920d-cb0f924ec07e.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\DUMMY_CCBodyTattoos.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\durges_mangled_head_3060ca1e-6-6dxw.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\duskbladefeatsonevenlevels_ce0-3kh3.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\duskblade_0b9fe8cc-f707-9980-c-92bc.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\duskblade_586a7228-28c9-da74-d-68tb.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Dwarven_Weaponry_Axes.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Dwarven_Weaponry_Hammers.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Dwarven_Weaponry_Kingsguard.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Dwarven_Weaponry_Runes.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Dwarven_Weaponry_Steamgun.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\DWrite.dll
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\DyeableNails @SN.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\dyeable_nails_075217e4-db5e-00-86di.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\EditedAnimationBlueprintForDaniMode_db9e1f89-64f0-3288-0437-89932ee25e93.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\eilistraeedice_3c77514b-7df9-c-3r3u.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\eilistraeesarmory_46799ec2-01f-a1ij.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\eladrin_1276f9f4-4dd6-dcc3-edc-cmow.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\ElderbloodDraconicBloodline_3f1a34a9-8255-fc35-9fe1-13bd4fc3d61a.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\eldritch-rays_99378650-950c-4e-lvzx.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\ElectricGuitarMod.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Elemental_Spells_SHV.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\elemental_sword_d36ef04a-f3b2-2dqn.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Elfsong_Ladies_Head_Pack.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\elledwyn_hairstyles_f148638d-8-coic.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Elle_Nature_Garb_aa7ad48e-babd-fca4-870a-041cbe20787d.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Ellian's Heads @SN.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\ElminsterEdits_7a58b524-6b1b-05b0-a224-f5769f075fe2.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\ElvenBladeWeaponry.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\ElvenWeaponryKatanas.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\ElvenWeaponryKatanasFriendly.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\ElvenWeaponryLongbows.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\ElvenWeaponrySmithingKit.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\ElvenWeaponrySpears.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\ElvenWeaponry_Wands.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Elven_Weaponry_Axes.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Elven_Weaponry_Band.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Elven_Weaponry_Daggers.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Elven_Weaponry_Dryad.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Elven_Weaponry_Glaives.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Elven_Weaponry_Robes.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Elven_Weaponry_Rogue.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Elven_Weaponry_Tutorial_Chest.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\emberswardrobe-tf-4k_2a1ac81c-ccjj.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\emberswardrobe-tf_afaf1183-922-imyp.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\EmpressGown.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\EnmityDarkGlassV4.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\environs_77bdbe2d-a59b-588a-6c-1bhn.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\EotB Universal Automatic Patcher.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\EotB_Patch_Clansong.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\EotB_Patch_Rathgor.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\EotB_Patch_Vexa.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\eqlngerie_7b25c953-f727-cab3-3-hobi.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\erinyes_37d61634-4807-9624-132-0dbc.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Erinyes_CC_Patch.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Eternal_476edb7f-7b55-795b-35e1-708c1b67c5d0.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\evclywr_260c5bec-31e3-f663-356-a7i6.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Excalibur- A Holy Sword Mod.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\excalibur_74196985-814f-b30d-5-dmnj.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\expandedarmoury_aeb8f5b8-70d9-8kz6.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Expanded_DGB_Body_Selector_A_6620355d-4b3f-50c3-ec07-80fddcdd7db0.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Expansion.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\explosion_99175808-dc94-0061-9-anms.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\ExtraEyeColors.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Extrareach_AIO.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\extra_encounters_plus_6324f71c-7nct.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\EyesOfTheBeholder.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\ezn_facehorns_6ce5b0cc-9478-90-g85p.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Faces of Faerûn WotD Aasimar Patch.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\facesunlocked_25925f26-f8bd-4a-1sne.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\faeruncolors-2000-2lin.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\FaerunFaces @SN.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\FaerunVeils-Beard @SN.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\FaithfulFaithlessD.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\FANGs Dress.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Fantastical-Multiverse.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Fantastical_Compendium.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Fatebond.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\feat_every2_lvls_nightbringer_-dwin.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\fed_3baef2b9-80d3-777b-a256-39-9yh3.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\FelineStarterPack.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Ferrety's Features - Lycanthropy.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\FeyElfHeads.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\FeywildAntlers @SN.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\feywilddice_5cd5cdb0-382e-b5b5-7gfu.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\ff_cleric_equipment_b72a4134-b-4vlf.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\FF_PATCH_BB26DragonbornSubraceExpansion(PHB).pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\fightersubclasses5ecombined_88-eq9q.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\FighterSwordmaster_ad46b21c-20a5-89d7-98df-e7d00f990ec0.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\fightingstyles_21ad589d-2baa-a-bnpd.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\fireballdice_e6daee50-3c37-bf3-cka2.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\firechosenone_9cd2b36b-9d54-20-af4v.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Fizz's Head Mod.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\fleshforge_dgb_subraces_gem_dg-3dy3.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\fleshforge_platinum_dgb_patch_-bqyj.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\FlorrickRedux_ff8acbbe-0753-7f7a-fd98-b241ae61a353.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Flosilvanus_Outfit_00d3bbe2-8ade-3424-0c82-4bd27321a2c2.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\fmftale_57905b09-bd1d-cca7-2be-6vvr.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\forcemagic_50aef68c-c8b0-31bf-a7qd.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\forgottenrealmsarmaments_b2750-6ghj.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\foxearsandtails.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\foxeylady_f35637a3-adb6-43e9-9-06za.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\FreeEquipmentSwapping_c0b825ad-950e-dae1-7b83-6ff95dbb6b3e.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\FreshWithers_Hood_Down.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\frfswrds_f4628d23-592b-439f-0d-qwjm.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\friendswithbenefits_d412b8d3-2-k7xo.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\frostknight_2a5cc14c-056f-6397-2mwx.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\frostpaladin_2b6ab4dd-0dcd-b75-egrm.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\frozensorcery_010ef5c3-e3f2-fc-chmi.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\full_caster_paladin_spell_slot-7gq5.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\gargauth_tiefling_83950f9e-a8c-nqfr.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\gemdragonbornsubraces_6c64c828-2nwz.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\gem_draconic_ancestries_51e743-f28r.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\gem_dragonborn_e33719a5-16fb-1-cdnn.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\gg_druid_equipment_fdd8955f-00-1wah.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\GG_PartnerPoses_MxMS_b6ca166e-6a9f-e564-f5c1-49edf1f0929b.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\GimblebockAndCrewRedone_5324f367-8e9f-65fe-e146-ea2b77766f8b.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Gith_Beauties_Head_Pack.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\glitzyhorns_ed216cc2-6643-837c-1n0i.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Gloomy Flower_ShartHairReplacer.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\GlowEyes.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\GoblinLeadersRedone_1f61b12f-2e03-1ee5-3cbc-476614f4845f.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\godslayer_2a979984-4e6e-879d-5-a4vo.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\goliathrace_b29c1258-8ce1-64d8-gqg9.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Goon's Library.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Goon's Misc Bug Fixes.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\GortashRedone_e6fdd6dd-cdb4-4041-2d3e-42dc99254f88.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\grannyimmersiveweapons2_88db39-44mz.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\graviturgymagic_f0a59ad2-fb94-62xd.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Hair catalog Part 3.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Hair Catalog Vol2.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\haircatalogpt3_f01989fc-8bb1-4-2bbr.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\haircatalogvol2_c15d21cb-93b6-0ym6.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\haircatalog_ce29f92b-b596-4a1b-1rdu.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\haircollection_57b22f40-4886-9-8q6y.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Hairstyles Cauldron 2 @SN.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Hairstyles Cauldron @SN.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\hairunlocked_e4aaf48d-06ef-f53-5ohm.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Half-Dragon - CC Patches - AIO.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Half-Dragon - CC Patches - Hair Mixer.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\HalfDragon.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\HalfDragon_16ba58e4-3ee5-4cfd-81e8-5a9f6d3f6b46.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Halsin.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\halsinpresent.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Halsin_F1_ee39788f-b266-413d-b7c9-a2876629a7e9.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\harbringer_of_doom_1_22b77b63-60af-910a-89a2-f5fc7ba11ed9.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\HBB_Backgrounds_Icons_Fix.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Head VFX Universal Automatic Patcher (UAP).pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\heartshairpack_5e6abd3c-b572-b-3on7.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\HellsHathNoFury_1ac9c5ed-c459-15dd-fa5a-fe83443d0882.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\herald_armor_1_3_74404d07-17d0-fc3e-ceaf-0e34ba05011c.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\HeWhoWasEdits_5b9c4fc6-711c-c3ae-019b-fe8f6aeefde2.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\hexling_d8463080-9379-1046-b09-clvc.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\HideSlots_1c4c458d-1558-1030-935b-1c82c13efe4a.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\hip_sheath_1hs_0c4888a6-3d85-a-kxuo.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\holy_avenger_5d3553ce-8e75-a76-nl2w.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Hope_Armor_c0ecf7ef-3fce-4f96-f1a7-4d16c40eed53.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Hot Thing - Karlach Portrait.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\HT_HugYourShart_47e3d0dc-fcd1-862a-50a4-0e64ec5a4bf6.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\HumanoidTagFix.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Hunted_DynamicAmbushes_Revenge_System.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Hunter_in_Faerun-GreatSword-English_1.0.313.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Hunter_in_Faerun-Hammer-English_1.0.48.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Hunter_in_Faerun_ChargeBlade_v1.0.4_EN.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Hunter_in_Faerun_DualBlades_v1.2.20.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Hunter_in_Faerun_LongSword_v1.0.105_EN.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Icon_Library_SHV.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Illithid Emporium.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Immersive Character Icons.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Immersive Loading Screens - Creatures (English).pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Immersive Races.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\ImmersiveDeities.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\ImmersiveNudity_fed44741-19d4-2152-1466-9be710a9e893.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\ImmersiveStartingGears.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\immortalscratch_bd8e3e0e-8f1f-bdkr.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\improvedswordofjustice_aa26c13-bvlr.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\impui_26922ba9-6018-5252-075d-eqgb.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\ImpUI_P8_Fork_26922ba9-6018-5252-075d-7ff2ba6ed879.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\info.json
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\inspirationsuncapped_742764d7-jjbv.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\InvisibleWeapons.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\invocation_eldritch_smite_42da-7meb.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\IN_Core_1_b7e08ea5-2ece-991a-883f-619bb8fc0457.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\IN_Corpses_dda33135-8c5c-4a0f-2bd2-a284ab2a9cd8.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\iridescentpearldice_4270d77d-5-8fhq.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\ironrevenantclass_c7c442a6-504-c8ew.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\ironrevenantfeats_458f194d-1e2-c8ra.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\isekaifighter_e2afc66f-501b-3e-3y4s.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\IsobelChildofReithwin_dd240f36-636f-e695-20e6-9bed8980c80c.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\IsobelRedux_2786efd2-975c-bb35-21b2-514c851c35cf.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\jawsem_fluffy_tails_6a547d10-b-1ulg.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Jennie - EOTB.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\KaghaRedux_4dd024b7-9dd0-a9fc-de22-6da914b7fcf8.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\KaiLimeUI_C.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Karlach's Long Hair.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Karlach_as_Dragonborn_EL_0903265d-b9e8-4453-d688-214d51010220.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\karlach_regular_181dfdc5-abc2-i8tr.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\katana_set_a327ad57-4a96-99ea-2tsg.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\kayhairextensions_85d64b7f-9a8-1zoj.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\kayhairmod_9b4ebeae-112c-dccf-6cf8.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\KayMaterialLibrary_896aa172-c026-9e72-7c91-9d67e17595e6.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\KAZSTRA_UniqueTav_EOTB.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\KethericThormRedone_171ce351-5379-5084-4683-bd62ed15245e.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Kikyos_Camp_Remake_Wyll_9abf0d85-6636-d867-bdcc-5ad2d2ad3be5.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Kikyos_MP_Camp_Overhaul_788842a9-4e8e-ffc5-be2d-9c9df477c862.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Kikyos_Tent_Remake_Astarion_fa0044bc-083b-daee-57b2-60a6e22d5b29.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Kikyos_Tent_Remake_DB_Karlach_b7d14d1a-ef6b-ae11-c507-a34279dbe5f4.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Kikyos_Tent_Remake_Gale_dae76f38-708e-91e0-88a9-2493e74b483d.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Kikyos_Tent_Remake_Laezel_Alt_a69bddec-4f46-a75d-c931-53bc865a4e66.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Kikyos_Tent_Remake_Shadowheart_f1f5d1d4-6b7c-d482-32a4-7959c05ccd61.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Kikyos_Wilderness_Camp_5ef4f614-31ea-0c0f-b6b3-634d7a1d3217.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Killer.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Knight.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\koralinasmoreheads_8471ffec-bc-ijzh.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\KorillaAndHopeEdits_8d82b451-2d2f-71d5-f969-4db5ff27dd99.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\kotrd_92b17367-b9c1-5b18-f7ae-0tjm.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Kylin_Horns.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Kyou Hairs @SN.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Kyou Hairs Pack2 @SN.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\KyouDivine Hair @SN.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\KyouHair1 - Copy.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\laserllamaoathofbeauty_3673342-ddop.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\LaserllamaSacredOaths.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\legacyofdeath_8df003a3-7cbd-dd-1cng.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\lei_piercings_a_87b282ab-c100-5hg9.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\LetterFromYenna_7f35280a-87e9-fbc9-69ca-3a97d35f69a3.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Lewds.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\LibsEffectUUIDs.txt
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\LighterLightyLights_6aa50183-bce4-576e-749f-3a2c60233b09.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Lightning Wolf.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\LightProbes.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\livingcrucible_6610a18f-738d-3-agis.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\lnmtfh_3a4970a2-c138-6498-1221-2xbd.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Longswordsonhips.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\LorroakanRedone_4587ec98-12ca-9a54-dae9-0a874bfb0ac5.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Lucy_Head.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\lunarsmite_591545d9-4091-743c-k9jc.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\LunaUmbra.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Luna_head.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\LunesIdleExpressions.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\lycanthrope_tree_805a7fb6-cad3-3d60-23b7-cf1f0e832aad.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\lycanthropy_fb38c940-93d8-cc87-9txr.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\LynCloakPack1.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\LynCloakPackTwo - CloakSlot.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Lynia_Raven_Witch_Outfit.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\LYRA_LYN_Ardeo_Jawbone_1.0.0.4.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Lythari.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\M30_Luxperviance_b2c10005-f71f-1c72-c427-d8da1a03d022.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Macesonhips.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\magefightingstyle_8ab4d1cb-002-6l79.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\magicfang_6b5636d2-bed6-2151-9-1uh0.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\MakeupAndTattoosIcons.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Makima Eyes Glow.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Malice_head.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Manalis_Vanilla_Feats_Overhaul_2_4ecf9256-6fe2-6786-4fe8-34331cc33ccf.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\MANTIS' ARCANE INSPIRED PRESETS.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\mantiscollectionii_4cd3ad72-b2-atym.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\mantiscollectioni_4253e2c0-a1e-3rhp.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\ManyMoreMonsters.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\marauder_f245f25f-46c3-750a-07-14mm.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\MarcusRedone_8ccbcf8d-47fe-995a-697f-29995d6ecc84.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\MascBarbStarterArmorForBT3.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\MascBarbStarterArmorForBT3_Replacer.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\MayrinaAndSiblingsEdits_9ec943b7-4935-e2ad-fbf6-3840495a4caa.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\mb0dotg_c5a10546-e3b8-4433-be7-1z9g.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\mb0_moonlighthc_ee8c8f2f-df9b-bzsd.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\MDGB_BT34_Custom_Armors_8d22361b-84f9-04f6-4952-52c8c35995c0.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\mdgb_bt34_fleshforge_patch_6e9-5rav.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\mdgb_bt34_fullclansong_patch_8-3yqc.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\mdgb_bt34_glowink_patch_9322d0-5xud.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\mdgb_bt34_wings_patch_6fa7763f-ds3g.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\medusae_eyes_6aefc3b5-133a-dd4-6dbi.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\medusae_hairs_2e77b714-918f-d1-4bga.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\medusae_muses_872385ae-def5-6a-0z0n.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Meet Everdawn (UTCA).pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Melpomene_Hair.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Melpomene_Hair_Sharran.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Melpomene_Hallowleaf.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\MercurialVisage_e28b240e-a3bb-6d71-1132-2fffb117196b.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\meta.lsx
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\MGNTN_ArabellaAct2Tweaks.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\MGNTN_WyllPactPoints.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\midnight_reverie_3c3fefe1-fc77-aata.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Miria_head.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\MIXARMOUR.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\MIXARMOURII.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\MizoraRedux_aee9b194-33ef-6c24-1595-f2d83b14bdfc.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\mm_fighter_equipment_e146fb3b-403n.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\MNTT_MonturasTrucos.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\MNT_MonturasDeFaerun.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Mod Configuration Menu.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\ModelMischief_58a3b84b-117e-8b71-3125-fa4e997ee42e.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\monksubclasses5ecombined_1f9ea-2cmo.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\monksubclasswayofthemaster_mod-0xyw.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Moon Flower_BOB_SeluniteShartHairReplacer.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Moon's Orcs.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Moonglow - Shadowheart Portrait.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\moonhead_69c74f0c-c97d-0ba4-d2-3qra.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\MoonlightSliversReborn_07f2c99c-915c-2fcd-4d8b-bd502ff02fb6.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Moonlight_Armor.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Moons_Beloved_95053ae2-df83-9abd-d60c-8b5d35b35419.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\More Noblestalk - Tutorial Chest.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\MoreAbsMinthara.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\morebeards2_14cf2c9a-8799-dea3-3gdh.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\MoreSpellSlots.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\MoreSpellSlotsAndFeats.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\more_beards_3_24708222-ba4e-82-1zkq.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Mouch30_Goth_Hairs.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\MSSAndFUnlockLevelCurvePath.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Muscular_DGB_Bodytype_3and4_c086db60-e1f4-20f5-1643-19f7dadca37a.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\MusicPerformWorkaround_a634d210-9926-494d-95bd-f263a092790e.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\MW_Landsknecht.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Myky's Hairstyles - More Slots.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Myky's Hairstyles.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Myky's Heads - EotB Patch.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Myky's Heads - Unique Tav Patch.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Myky's Heads @SN.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Myky's Heads.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\myopequipments_58ced6d9-a484-c-agli.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Myrkul_Weaponry_Scythes.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\myshkacomestocamp_ec242417-f14-0m0m.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\mysticwarden_0c01af3c-671c-8cf-03is.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\MystraEdits_382cd1dd-988f-5507-8985-72671c336efd.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\mystrasscrollsunlocked_7d064c4-8cpc.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\mystrasscrolls_1c1568b8-8a77-e-hqgw.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\naerys_asgorath_d56199ad-e1e8-axr6.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\naerys_corvid_5cce380e-33c2-cd-7mba.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\naerys_incendium_b00491f0-fa22-9jdf.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\nameless_one_5b6d90c1-301b-fa7-0sn8.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\naturewitch_777d21b5-c6ad-80d6-2okr.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\nauthiz_626df6eb-bb68-3120-4d5-8tqi.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\nazareth_armor_9d42b7d2-522e-7-hgvi.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\neetclass_99a0993a-0e6f-7f65-d-1fk8.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\nekocatrace_64389b43-08ff-17af-a3sr.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\NeonsAssortedHorns.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\NereEdits_1fae99b3-6eab-bf3b-c226-39588de5087b.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\New Race Heads - Deathborn Patch.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\nightbringer_438_9c4b345f-8db4-1a5e.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\nightbringer_armor_bcd11356-cc-bcht.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\nightdomain_0e809008-995f-6d2b-7hu3.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\nightingale_5655654e-2b27-4336-3tgd.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\NinjomaIconLibrary.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\noira_physicspiercingimproveme-4fnb.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\NoxxsGreatsword_275e0232-5d33-4f0d-8def-b91930f1643f.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Nutty Armory.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\nymphrace_71ca2eaf-42ab-3479-2-1xjm.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Oaken Maiden - Jaheira Portrait.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\oath-of-mysticism_1d0a405e-cb6-1ckd.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\oathofconquest_7066e995-e7fc-3-kyma.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\oathofdivinetempest_bc1f237a-9-e07l.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\oathofguidance_10f7906d-764f-e-3xru.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\OathOfTheBelmonts.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\oathofthecolossus_455f780d-41f-byvl.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\OathoftheEldritchHunt.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\oathoftheironzealot_8a981d3d-3-bpww.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\oathofthephoenixa_2e9e87ed-0fb-0hhi.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\oathofthestorm_5078ce2d-db2b-f-dpnn.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\OBSC_Checkmate.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\OBSC_KhamsinTarget.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\OldBloodHunter.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\olympianpantheon_3a7d8559-730a-8gpf.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\onyx_acheron_203a60f0-f5d9-664-aguu.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\oo_paladin_equipment_78929dee-hjac.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Opalescent Threads.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Ophelia High Heels Collection.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Origin_Packs_bb1c52d0-4ddd-1b0b-90c7-b24e5ed9b129.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\OrinMakeover.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\OrinRedone_43f6706a-50c4-6268-83d2-09176112e381.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\OrpheusEdits_8ef07143-f05c-07b7-020a-b523289a4b69.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Our_Little_Hatchling_1e7b4acc-1078-d468-5c23-0ccd9a508dee.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\owlin_race_c1e87b16-c845-4254-ezdh.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\P4_CC_Colours_272fdafb-1322-4c19-97da-795a3e12ad98.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\p4_eye_colours_4d200a02-3fb7-4-blsf.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\p4_fringes_80fb12aa-1d82-4df4-8gdt.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\paladin-increasedaurasrange_7c-6kjh.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\paladinblade_aa4632ac-a002-efb-dcix.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\PaladinOathOfHells_c5240519-de4f-f495-9fb1-4b331d532aa1.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\paladinsdeity_3b5dd7f0-63a5-13-8cwb.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\paladinshavegods_590456d7-ced6-5n7u.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Patches_For_CC_Races_lsx.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Patches_for_VFX_Heads.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\pathfinder2ndedition_dda83752-cygo.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\pathofflame_73853928-8d34-9e63-1hit.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\pathofnightmaresdice_2c7ce694-aagp.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\PB_PoolParty_9852c5ef-2866-b99f-2dff-c9f9a38fe68d.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\pearl-seadragon_415363fd-bef0-1coz.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Permanent Fly Self NoVFX.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Permanent Speak With Animals.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\permastatus_de09b1da-fa7f-108a-osjn.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\PF2e_LevelUpMenu.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\phbadditionalspells_432aef16-4-7ddz.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\PHPRobin_e870033d-7c9d-e902-8706-977022c78caf.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\PhysicsHairPack.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Pitch_Black.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\platinumdragonborn_d8720307-4b-shqo.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\PL_Blind_Addon_Colors_6265d9ba-4cfc-797a-5e4d-d42003f975c1.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\PL_Fair_Eye_Color_Collection_a33411ea-9eaf-fbea-ed2e-b8e1e6318ca2.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\polyamoryfixes_6c253629-15d1-2-2muf.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\posesforweek3_4660b239-9f7d-3dbb-4d6c-2410b09123f4.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Potion_of_BlindSight.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\pp_warlock_equipment_68a952f5-29px.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Pride of the Gate - Wyll Portraits (Eldritch Blast).pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\prismdice_c92cbe8c-0c0e-0de7-7-6ntx.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\progressivedragonbornresistanc-5xvb.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\progressiveweapons_0f8ba995-70-5aik.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\PTW_Extra_Gear.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\PTW_Extra_Gear_TutorialChest.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\pyromancer_d4b73f48-0f79-5386-73vg.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\qmdrss_01296564-0f8a-19b0-e639-jlgc.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\quicks-werewolf_cc4f8395-ce68-bnsz.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\QuickSmallAnimationThingy_0af8a272-88aa-c345-e4f6-8b60194c76e5.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Quill-Breastslang_c55f8797-82c7-d2b7-aa4a-112ab53db76a.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Race CC Universal Automatic Patcher (UAP).pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\RaceInheritanceFramework_d548bdd3-12a1-6047-6ac1-d5d1867d4e2f.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\RadiantThreads.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\rangersubclasses5ecombined_49b-6i4g.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Ranni the Witch.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\rathgor-reforged_assets_68df22-a91a.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\rathgor-reforged_assets_dmh_ad-6j1t.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\rathgor-reforged_head_56bee93d-d2gt.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\reallyshadowheart_e49a2415-9dd-2j2s.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\rebelswords_511f661e-c849-c8d3-ib1n.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\reforged_assets_pearl_dfe0cca9-fa1r.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\reforged_assets_vexa_c4f983ea-6gxq.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\reincarnatedsoul_hero_3cfeba88-1hoz.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\rel_full_ancient_c6c0d2bd-6198-c3yz.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\RenDivine Hairs @SN.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\RenHair.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\reuploadlevel240_09b1f223-7c0d-3ll1.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\RichTraders.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\RingOfMoveAnything.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\rogueswashbuckler_55cc651e-129-g4zv.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Rogue_Tattoo_807fb10c-d697-dce1-8047-04651b560acf.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\RomanceImmersion.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Ronin.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\RoseBardRedux.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\rosymorndice_a342f648-c07d-e94-3y6i.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\rr_barbarian_equipment_42d1e5c-azaw.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\rs_horns_c010aaab-09ce-4ea0-fd-gn3y.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\RW_DraconicSorcererGear.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\saber_83d157a9-42fa-29cb-fd4a-5iin.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Saers_Horns.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\SAMURAI v2.75.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Samurai5e.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\SAR_Unarmed-Paladin-smites_faa4ff27-6fc0-a163-23d2-54a5e5187a7b.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\SatyrRace.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\SatyrRaceFoFPatch.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\SatyrRaceKylinHornsPatch.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\SatyrRaceSaerHornsPatch.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\SatyrRaceVessnellePatch.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Scantily Camp Outfit.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Scimitarsonhips_daggeranims.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\SCO to Armor Slot.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\SCO-Addon.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\ScriptFix.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\SD_BT1_NB.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\seadragon_assets_ccfff6aa-9e2d-8gkx.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\seadra_dmh_f9bb9f98-414f-2781-5uiy.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\seadra_rathgor_9f128411-7ff6-5-0xbo.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\seadra_vexa_347dbaa9-379c-ad6c-dv84.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\selunearmor_f0f42e83-f303-e7c9-dfom.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\SeluneClericMKII.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\selunedice_5feeed97-d8b8-044b-2qyf.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\seluniteLingerie.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\seluniteoathbreaker_947cc7d7-a-0wnj.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\sem_weaponsbygranny_c68ad5dd-4-afq9.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\setsoffaerun_846541ec-6004-e85-kfxn.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\SGT_AstarionEdit_d73a76d5-d34e-a008-180d-6531df87b849.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\sgt_astralfury_ae46be95-b478-7-aqur.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\SGT_Darling face 1.1.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\SGT_Darling face.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\SGT_Dungeons_78066c89-7e01-30d1-d9e4-c9e10af27854.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\SGT_GaleEdit_2b2df18b-ad91-79fb-882c-2c1813f0a313.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\SGT_HalsinEdit_d4e23104-9f7f-d1c6-bf8b-7e61a2026b44.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\SGT_JaheiraEdit_801d16be-dca8-cdcb-72d3-6c41c312f62e.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\SGT_KarlachEdit_ad691c90-093a-33fe-81d4-3d33cb3b06e2.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\SGT_KillerQueen.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\SGT_LavishLocks_a983db9b-6627-72ff-f1d7-552578faee00.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\SGT_Magus Selectus - Gale Portrait.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\SGT_PrideOfTheGate_Armor_af4e97aa-6cad-a78f-4eff-e22936cebfcf.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\SGT_ShadowheartEdit_804633d0-ba22-1005-29f4-cfbce9ddd287.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\SGT_ShartArmor_Tut_55ac11c1-a6d4-a700-99f9-0ebe0d6d1abf.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\SGT_TasteOfPoison_109503d1-750a-378f-febb-3145eac4f9df.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\SGT_ViennesWardrobe_7080a306-a195-9369-afd5-c8aabb12e19a.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\SGT_Weather_AIO_4adff86c-7228-4622-bbba-c28c64220184.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\SGT_WyllEdit_742d433f-b526-78fe-5d0f-a3a8760cc6d7.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\shadarkai_87c2216f-e6a3-1846-8-btwn.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Shadow Magic Expanded.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Shadowheart Tent - No Statue.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\shadowheartdice_234dfd4b-4717-dq3e.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\ShadowheartTattoos_LessIntense.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\shadowheart_true_werewolf_2f5e-0txw.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\shadowheart_werewolf_7f90f5de-buxg.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\shadowspells_ec11b323-a7a9-89c-2q6y.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\shinobi_beaebb5f-9c81-117c-3e8-5g2e.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\ShionsOniGreatsword_e9b5ec8c-e674-44e8-9283-353ec06a9b6f.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\shortswordstodaggers2.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\shortswordstodaggers_20a2b82a-bk9g.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\showcampnightnotification_6357-8uk7.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Silverwings.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Silver_HairMixer.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Silver_HairPack.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Silver_HairPack2.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\simplenymph2_04c29312-0713-b84-fj7p.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\SimpleNymphBackgrounds.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\SimpleNymphForestDice.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\SimpleNymphItems.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\SimpleNymphSX.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\SimpleRangerOutfit.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\SimpleRangerOutfitTutChest.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\SindaeTexturePak.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\SkinBeautyTexture_Base.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\SkinBeautyTexture_Shiny.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Skip Prologue.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\SkullyAndMurder_Accessories_c0f5c2b1-ea37-17f2-6d9d-316a3652a5ae.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\slayer_assets_dmh_012f1a5a-ffb-5fqz.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\slayer_assets_pearl_54da0a5b-0-bk8r.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\slayer_assets_rathgor_62a82780-8lfy.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\slgerie_6683385d-365d-dd2c-579-1sah.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\slhairpack_6af9a409-c4de-4c21-66km.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\smallnylrunaaoe_aca1548c-1423-4pps.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\SN_Dryad.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\SN_FeyBound.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\softer hair and beard.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\sololevelingclass_317f1a51-95a-4lom.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\SoloLeveling_b9c1d5f0-c0b6-8a01-00dc-14bbf18057a0.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\SolSelunites_be9862f3-8b52-f846-689c-b049b017f068.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\SorcererDivineSoul.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\SorcererPHB2024.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Sorceress_Armor.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\sorcubusclass_f862919f-c51b-56-mi6z.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Spaceling_3f2972f8-4e21-1f71-f7aa-0cdd8dc6cf99.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\spellupdate_9fa6010f-f970-a812-6dug.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\SpicyTime_7a9667d8-d760-e801-1355-8e280c090696.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Spiritbinder.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\SPKNightsongDress.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\splitdye2_49a87540-1e97-0f6e-f-dsnr.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\splitdye_608a068e-1f1b-c289-14-5gam.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\sprtnarmr_dc350aa5-ddc0-5d9a-0-4dh0.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\SR_Legacies.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\ss_bard_equipment_7c3bf56c-32f-4vas.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\stainedglassdice_742aafba-180a-8pog.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\StandaloneMultiRomanceV2.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Starmage.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\startingarmorenhanced_f7c69733-4jh3.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\STAV [VT].pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\STAV.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Strap-On.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Strapon @SN.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\subclass_ophidian101_6ac52c89-91cn.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\succubinesorcerer_9d67b4d8-987-9zry.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\succubirace_212f1094-a170-384b-8qza.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\succubusclassfeats_b8875a2d-d1-hgn1.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\SuccubusClass_f27bd72a-4912-f15d-8852-d4350824e58a.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\succubus_subraces_e3e412af-286-l7de.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\succubus_tiefling_subrace_e35f-0amr.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\SummonEnhanced.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\sunsword_4d1bf10f-0874-93e5-6a-kyc7.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\suro_vphair.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\SWEATkaz_unique_tav.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Sweet Witchy Curls - Hair Pack.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\SweetGenerous' Hair catalog 1_1_0.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\SweetLittleHairPackVol2.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\SwordInStone.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\SwordInStone_Replacer_e0f94a2d-5199-c759-d12b-cd464fbbd49e.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\SwordSaintClass.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\sword_saint_13d95a25-5b67-fd55-2bmy.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\SymbioBlade_7fcf9613-4e0e-6cab-095f-7aeaa6df45ae.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\tacticianenhanced_7d6712c3-3b6-a0le.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\TagFramework.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Tailless_Tieflings.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\tashafeats_e285bbbb-f352-f08e-hnys.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\tashasadditionalbardspells_30c-05ec.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\tashasadditionalspells_1adbf76-muf8.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\tashascauldronoutfits_3102fb42-e7bp.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Taste Of Poison - Minthara Portrait.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Tav's Room in Act III Camp - Slums 1.1.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Tav's Tent.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\TavSalon Accessory @SN.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\TavSalon Hairs @SN.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\TempestKnightSorcerer.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\tensuraclasses_7a30897c-1e40-f-dzpw.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\tensuraextrafeats_d61b35b1-f2f-oi0s.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\testproject_901caed2-9f01-e605-9fcd.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\test_4b516620-9c56-aa18-96ae-a-dk21.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\The Viltrumite Race - Faces of Faerun Patch.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\The Viltrumite Race - Vemperen's Other Heads Patch.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\The Viltrumite Race - Vessnelle's Hair Collection Patch.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\The Viltrumite Race.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\theastralbornrace_41a7d277-462-281j.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\theduelist_cs_9982a270-b0fa-54-7w2c.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\TheGunslingerOffHandAddon_db9c5c90-6f70-f07a-153e-d873fc5f803d.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\thegunslinger_1f2b82d7-19c8-73-bhkk.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\TheGunslinger_RiskDie_ShortRest.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\TheGunslinge_ExtraFeats2Levels_1043510a-69e0-f71d-6eb0-a89c2be1d13a.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\TheGurRedone_088b49a2-b78a-11e8-c690-1d1790d5a76d.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\theunbrokencircle_55349ab4-0af-busc.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\the_heart_champion_061bb8dd-21-hunu.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\The_Space_Between_Poses_ad1b627f-0ee3-08a8-dd93-c72560cc3340.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\thornwhiprebalance_312f971f-80-2smr.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\THSIconPatch.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\TieflingHybrids.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\TieflingsRedone_e1731aa5-1196-2534-2718-a08095a2e23e.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\tlh_grd_guardian_main_4f6ab68d-4fgf.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\TPT_Armor_Compendium_d5918d3e-e2e0-3e2b-40ed-abdc04980d49.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\TradersLoot.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Transient_Guests_Are_We.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\TransmogEnhanced.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Trips_Piercing.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Trips_Shaders.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\TutChestMover.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\TutorialChestSummoning.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\unholy_smite_oathbreaker_1bb5c-2tbq.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Unique Tav - Half-Dragon.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\unique_tav_EotB_patch.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Universal STAV Patcher.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Unlocked Deities.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\unlocklevelcurve_a2ffd0e4-c407-4p40.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\UnlockLevelCurve_Patch_5eSpells.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\UnlockLevelCurve_Patch_Improvement.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\unlocklevelcurve_patch_xp_news-fxba.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\unlocklevelcurve_patch_xp_x05_-gwt5.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\unyieldingradiance_e4fd9872-e4-5j87.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\uu_monk_equipment_00581072-8d7-lxvp.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\valkyrieclassfeats_84cccaf1-9e-6x4l.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\valkyrieclass_13db98cb-4c23-28-4yck.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Vampire_Race_75c9bef5-b5bd-b383-1598-c40cef3ebd06.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Vanilla Hair Mixer No Beards for Elves.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\vanilla_colours_for_all_470714-asqk.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\VantaBlackDye.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Variance- A Human and Half-Elf Feature Rework.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\VariedDraconics.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Veils of Faerun - Beard Slot UNPACKED.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Vemperen (Other) Heads @SN.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Vemperen_Heads_Fixed.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Vemperen_Heads_Fixed_WotD_Aasimar_Patch.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Verbena_Nymph_clothes.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\VessnelleHair1 @SN.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\VessnelleHair2 @SN.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\VessnelleHair3 @SN.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\VessnelleHair4 @SN.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Vessnelle_Hair1.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Vessnelle_Hair2.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Vessnelle_Hair3.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Vessnelle_Hair4.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\vexa_0571ff38-d7c9-f409-4591-3-3mj8.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\VFX_Library_SHV.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\VFX_Library_VladsGrimoire.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\VFX_Vault_SHV.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\ViconiaDeVirRedone_3f8f4aa8-4793-2ab4-10d5-747c9070f315.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Violets_Head_Boutique.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Visible Shields for Patch 8.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\visiblepaladinaura_c425cc39-44-69so.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\VisibleShieldsU.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\visibleshield_87d131a1-cf57-74-7g2t.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\VolitionCabinet.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\VoloEdits_fb363092-a891-4d12-5cfd-9227ab11edec.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\voltblade_63aad186-8f3d-1072-6-45xa.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\VossEdits_293c678a-cca2-e3ca-ac24-a55e8feeedc9.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\VS8FED.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\VulpineSP @SN.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\VulpineStarterPack.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\vv_rogue_equipment_43a6a201-0b-etuk.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Warforged_9a9ba6d0-2a1c-8fa2-c7d2-ff92beb9027b.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\warlockcelestial_1606234f-48f1-hxy1.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Wasteland_Weaponry_Barbarian.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\waypoints_400daab4-2ffe-436d-d-8nh8.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Weapons_20039141-28ec-89fe-096c-b33e50e03cf3.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\weapons_nightbringer_nb438_2d7-iblm.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\weave_bound_b3e71ef9-2d27-fdb4-2orx.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\weightlessconsumables_1d582ce5-bl3x.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\weightlessgold_81117bd5-de2f-a-du9y.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\WerewolfShadowheart - optional.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\wildshape_9bfb6d29-6cec-c415-d-3ext.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\WingsAndHalos.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\winter_elves_63f95ded-4983-13b-7x5o.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\witcher_70a17e8d-33f1-bf64-253-2ydh.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\witcher_ff646554-d6bf-0bd8-3fc-2rw8.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\witcher_subclass_ks_f630bb3b-5-5wil.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\witch_class_e30698bf-4a99-2989-ameo.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\witch_e54f5ed7-cd47-8d14-b3f6-dfzj.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\wizardly_updo_default_623966ce-b2a0.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\wizardly_updo_longer_3a43c4e4-7jeq.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\WolfheartBlackFur.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Wolfkind.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\WotD-Aasimar.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\WotD_Aasimar_Simple_Eyes.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\wowwarrior_951cbea7-d9d3-f32e-6bpn.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\WrinkleMapeSmoothn.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\wrongway_gear_consolidation_3a-0xxd.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\wrtarm_f92bdcb3-2d0b-c7a6-639c-4ttw.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\wtgrlcwby_46723350-9ad0-f935-2-o7ss.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\ww83_rogue_subclass_phantom_e3-flaq.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\ww_wizard_equipment_d66abcbf-b-0x5m.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\xanatharsadditionalspells_a5bd-4sxv.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\xfed_aio_af330e86-7335-b20c-ce-ankb.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\xfed_campchest_caa82196-33c8-6-3bsh.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\xp-multiplier_191b4ead-e27a-49-9c9b.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\xxHead HEL - Eyes of the Beholder.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\xxHead HEL - UT EOTB - WotD Aasimar Patch.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\xxNFHP4HDEHT @SN.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Yogurt Heads 4.0 - EOTB.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\yuan-tiplayerrace_79536acc-2ea-c5bj.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Yves Hair Gallery.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\ZevlorRedone_9deccb56-2e7a-2851-ccf6-0b768a190aab.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\ZevlorRedux_c3c9e9af-cfd3-5357-929c-ff603ecaffc4.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\ZhentharimRedone_8b7c6505-b45a-5d74-4b41-fddc5f858907.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\Ziva_ElegHeelsChainStockings_CampwearBD1.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\ZrellEdits_f9ee5b6c-a148-0d74-12b1-5017f900b212.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\ZrellRedux_1d17ab00-d7ec-65c6-6b6a-3b84c25aa50e.pak
+C:\Users\thego\AppData\Local\Larian Studios\Baldur's Gate 3\Mods\zyra_druid_dd1f5d43-d814-6f93-0zgj.pak

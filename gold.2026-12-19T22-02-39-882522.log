@@ -1,0 +1,18 @@
+[20-12-2026 04:02:43:941][D:\Jenkins\workspace\Repo\FW4\Release\Stable\LSProjects\Framework\Code\DiscordBinding\DiscordAPIManager.cpp 71 dsc::DiscordAPIManager::Init]: Failed to initialize discord core: 4
+[20-12-2026 04:03:03:916][D:\Jenkins\workspace\Repo\FW4\Release\Stable\LSProjects\Apps\Gustav\Code\EoCClient\Client\GameStateThreaded.cpp 32 ecl::GameStateThreaded::GameStateWorker::DoWork]: Client Thread start: ClientInit
+[20-12-2026 04:03:04:710][D:\Jenkins\workspace\Repo\FW4\Release\Stable\LSProjects\Apps\Gustav\Code\EoCClient\Client\GameStateThreaded.cpp 54 ecl::GameStateThreaded::GameStateWorker::DoWork]: Client Thread ended: ClientInit
+[20-12-2026 04:07:29:580][D:\Jenkins\workspace\Repo\FW4\Release\Stable\LSProjects\Apps\Gustav\Code\EoCClient\Client\CloudManager.cpp 879 ecl::CloudManager::SyncToCloud]: Uploading cloud save:
+Local Path: C:/Users/thego/AppData/Local/Larian Studios/Baldur's Gate 3/PlayerProfiles/Public/modsettings.lsx
+Cloud Path: _PROFILE_Public/modsettings.lsx
+newFile? No
+	 Time local - cloud: 1797739343 - 1797738202 
+[20-12-2026 04:07:29:597][D:\Jenkins\workspace\Repo\FW4\Release\Stable\LSProjects\Apps\Gustav\Code\EoCClient\Client\CloudManager.cpp 879 ecl::CloudManager::SyncToCloud]: Uploading cloud save:
+Local Path: C:/Users/thego/AppData/Local/Larian Studios/Baldur's Gate 3/PlayerProfiles/Public/config.lsf
+Cloud Path: _PROFILE_Public/config.lsf
+newFile? No
+	 Time local - cloud: 1797739649 - 1797738978 
+[20-12-2026 04:07:29:601][D:\Jenkins\workspace\Repo\FW4\Release\Stable\LSProjects\Apps\Gustav\Code\EoCClient\Client\CloudManager.cpp 879 ecl::CloudManager::SyncToCloud]: Uploading cloud save:
+Local Path: C:/Users/thego/AppData/Local/Larian Studios/Baldur's Gate 3/PlayerProfiles/Public/profile8.lsf
+Cloud Path: _PROFILE_Public/profile8.lsf
+newFile? No
+	 Time local - cloud: 1797739649 - 1797738978 
